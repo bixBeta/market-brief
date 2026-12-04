@@ -1,0 +1,996 @@
+{
+  "date": "2026-12-04",
+  "weekday": "Friday",
+  "session": "PRE-MARKET",
+  "generated_at": "2026-12-04T07:58:00-06:00",
+  "data_as_of": "Pre-market quotes from StockAnalysis.com quote API and Yahoo Finance v1 screener/v7 quotes, ~7:38–7:52 a.m. CT Dec 4 (futures/VIX/10Y/DXY/WTI/gold/bitcoin ~7:33–7:48 a.m. CT, after the 7:30 a.m. jobs report; prior cash closes Thu Dec 3)",
+  "headline": "Nasdaq-100 futures drop ~1.5% on a WSJ report that OpenAI's revenue is running ~20% below target, while Dow futures edge up after a surprise 6,000 payroll decline.",
+  "snapshot": [
+    {
+      "name": "S&P 500 futures",
+      "level": "7,387.00",
+      "change": "−28.50",
+      "pct": -0.38
+    },
+    {
+      "name": "Nasdaq-100 futures",
+      "level": "27,253.50",
+      "change": "−403.00",
+      "pct": -1.46
+    },
+    {
+      "name": "Dow futures",
+      "level": "51,410",
+      "change": "+172",
+      "pct": 0.34
+    },
+    {
+      "name": "Russell 2000 futures",
+      "level": "2,785.20",
+      "change": "+2.60",
+      "pct": 0.09
+    },
+    {
+      "name": "VIX",
+      "level": "19.47",
+      "change": "+1.01",
+      "pct": 5.5
+    },
+    {
+      "name": "10Y yield",
+      "level": "5.046%",
+      "change": "−0.030 pt",
+      "pct": -0.59
+    },
+    {
+      "name": "DXY",
+      "level": "104.67",
+      "change": "−0.37",
+      "pct": -0.35
+    },
+    {
+      "name": "WTI crude",
+      "level": "82.23",
+      "change": "−2.13",
+      "pct": -2.52
+    },
+    {
+      "name": "Gold",
+      "level": "3,730.90",
+      "change": "−40.00",
+      "pct": -1.06
+    },
+    {
+      "name": "Bitcoin",
+      "level": "52,274",
+      "change": "−115 (since 00:00 UTC)",
+      "pct": -0.22
+    }
+  ],
+  "cash_close": [
+    {
+      "name": "S&P 500 (Thu Dec 3 close)",
+      "level": "7,405.98",
+      "pct": 0.06
+    },
+    {
+      "name": "Nasdaq-100 (Thu Dec 3 close)",
+      "level": "27,610.99",
+      "pct": 0.89
+    },
+    {
+      "name": "Dow (Thu Dec 3 close)",
+      "level": "51,156.87",
+      "pct": -0.2
+    },
+    {
+      "name": "Russell 2000 (Thu Dec 3 close)",
+      "level": "2,778.70",
+      "pct": -0.09
+    }
+  ],
+  "drivers": "Tech is leading lower: the Wall Street Journal reported OpenAI ended November at a ~$50B annualized revenue run rate, flat over two months and ~20% below its internal target, citing a weak reception for GPT-6.2 and competition from Anthropic. That hit AI chips and infrastructure (NVDA −4.3%, MU/AMD −4.8%, ARM −7.6%, ORCL −5.3%, CoreWeave −6.7%), with semis (SOXX −4.5%) the weakest group; Bill Gates's letter to Congress warning AI will soon beat people at most tasks added to the unease. The November jobs report was a surprise: payrolls fell 6,000 vs ~90,000 expected, October was revised to +144,000, unemployment dipped to 4.0% as participation fell, and hourly earnings rose 0.2%. Futures pared some losses after the data and the 10-year yield slipped to ~5.05%, but the Fed is still widely expected to hike next week (Polymarket ~93% for 25 bp). Dow and small-cap futures are slightly positive, oil is down 2.5% and bitcoin is steady near $52K after Thursday's encryption-scare plunge.",
+  "calendar": [
+    {
+      "time": "7:30 a.m.",
+      "event": "November jobs report",
+      "detail": "Payrolls −6K vs ~+90K est.; Oct revised +144K; unemployment 4.0% vs 4.1% est.; AHE +0.2% m/m"
+    },
+    {
+      "time": "9:00 a.m.",
+      "event": "UMich consumer sentiment (Dec, prelim.)",
+      "detail": "Prior 51.5; 1-yr inflation expectations prior 3.7%, 5–10 yr prior 3.3%"
+    },
+    {
+      "time": "Before open",
+      "event": "Earnings",
+      "detail": "No notable reports (Yahoo); Thursday after-close reporters trading pre-market: DOCU +8.8%, S +9.1%, PATH −9.7%, GWRE −10.0%, VEEV −8.1%"
+    },
+    {
+      "time": "After close",
+      "event": "Earnings",
+      "detail": "No notable reports (Yahoo)"
+    },
+    {
+      "time": "Next week",
+      "event": "FOMC meeting",
+      "detail": "Markets price a ~93% chance of a 25 bp hike (Polymarket via Unusual Whales)"
+    }
+  ],
+  "notes": [
+    "Task ran at 7:48 a.m. CT, so session = PRE-MARKET. Movers use live pre-market quotes (~7:49–7:52 a.m. CT) vs Thursday's close, read in the Mac's built-in browser.",
+    "Universe: Yahoo v1 screener, US equities with market cap > $2B and price > $5 (4,626 names, 1,279 with a fresh Dec 4 pre-market quote; OTC excluded). Pre-market volume and cross-check prices from StockAnalysis.com /api/quotes (ep/ecp/epv); StockAnalysis figures shown.",
+    "Quality gainers/losers require ≥5K pre-market shares; thinner prints left out: AGX (+5.5%, 1.6K sh), CGAU (+5.4%, 1.6K), AVTR (+3.8%, 2.4K), TGS (+3.6%, 179 sh), DIOD (−8.2%, 1.3K), CHRN (−6.5%, 1.6K), SITM (−5.8%, 5.0K).",
+    "Rel vol (pre-market) = pre-market volume ÷ 3-month average daily volume (Yahoo), so values are small fractions of a full day.",
+    "Watchlist applied strictly: the AI/semis selloff on the OpenAI report is a sector move, not a listed company catalyst, so CBRS, ARM, CRWV, COHR, AXTI, CRDO, NVDA, MU, AMD, ORCL etc. are in 'excluded'. TTD's +10.7% follows a media report that YouTube is considering opening ad inventory to third parties — not a listed catalyst type, so excluded. DOCU (98K shares) and GWRE/VEEV failed the 100K pre-market volume test.",
+    "FRHC: −50% pre-market (StockAnalysis $87.82; Yahoo $89.91, −48.8%) on 69K shares with no company news found on Yahoo or web search. Listed as a loser with that caveat; possible bad print/thin trading — verify at the open.",
+    "AMAT and AVGO show an identical prior close (344.08) and pre-market price (329.00) on both Yahoo and StockAnalysis, which looks like a feed error for one of them; AMAT left out of all lists, AVGO dollar volume not used.",
+    "ANT: StockAnalysis shows −0.03% ($121.00) while Yahoo shows −0.74% ($120.15) and the Yahoo live blog cited a ~3% drop earlier; sources disagree, shown with StockAnalysis figures in Most active.",
+    "Under-$5 lists from StockAnalysis.com pre-market gainers/losers top 20 (Dec 4), filtered to price < $5 and pre-market volume ≥ 100K. CHPT ($10.63), RETO ($5.13, post-consolidation) and CCTG ($9.47) were above $5; SXTC, CURV, CHSN, TRIB, AARD and others had <100K shares. Float n/a.",
+    "Most active: pre-market share volume from StockAnalysis for ~120 large/active and moving names (not an exhaustive scan); dollar volume = pre-market price × pre-market volume on the same set. ETFs excluded.",
+    "FNGS (FANG+ proxy) had no pre-market quote, so FNGU's underlying % is null.",
+    "Earnings: No notable companies report before the open or after the close today (Yahoo earnings calendar); 'before_open' lists Thursday after-close reporters and their pre-market reaction.",
+    "Website publish: checked via GitHub API and the live site (see final message)."
+  ],
+  "sources": [
+    "Yahoo Finance v1 screener, v7 quotes, search headlines and earnings calendar (Dec 4, ~7:38–7:55 a.m. CT)",
+    "StockAnalysis.com pre-market gainers/losers pages and quote API (Dec 4, ~7:50 a.m. CT)",
+    "Yahoo Finance live blog 'Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises' (Dec 4, 7:46 a.m. CT)",
+    "Investing.com 'Premarket movers: AI stocks fall on OpenAI revenue concerns; SentinelOne jumps' (Dec 4); Unusual Whales jobs-report live updates (Dec 4); headlines via MT Newswires, Investing.com, IBD, Stocktwits, GlobeNewswire"
+  ],
+  "gainers": [
+    {
+      "ticker": "TTD",
+      "company": "The Trade Desk",
+      "price": 16.36,
+      "pct": 10.69,
+      "volume": "1.07M",
+      "relvol": 0.051,
+      "catalyst": "Report that YouTube is considering opening ad inventory to third-party buyers; >$100M cost-savings plan"
+    },
+    {
+      "ticker": "S",
+      "company": "SentinelOne",
+      "price": 29.0,
+      "pct": 9.1,
+      "volume": "812.4K",
+      "relvol": 0.076,
+      "catalyst": "Fiscal Q3 beat; CEO sees record net new ARR in FY27; Wedbush, Deutsche Bank, Morgan Stanley raised targets"
+    },
+    {
+      "ticker": "DOCU",
+      "company": "DocuSign",
+      "price": 83.5,
+      "pct": 8.84,
+      "volume": "98.1K",
+      "relvol": 0.035,
+      "catalyst": "Fiscal Q3 results Thu after close; Morgan Stanley target to $84, BofA to $76"
+    },
+    {
+      "ticker": "VSXY",
+      "company": "Victoria's Secret & Co.",
+      "price": 72.93,
+      "pct": 5.3,
+      "volume": "124.0K",
+      "relvol": 0.069,
+      "catalyst": "UBS upgrade to Buy, $110 target, after Thursday's 28% two-day slide"
+    },
+    {
+      "ticker": "CGON",
+      "company": "CG Oncology",
+      "price": 89.49,
+      "pct": 4.43,
+      "volume": "7.6K",
+      "relvol": 0.005,
+      "catalyst": "PIVOT-006 data in line (RBC); insider bought ~$1.7M of shares"
+    },
+    {
+      "ticker": "AGLT",
+      "company": "Agility Robotics",
+      "price": 9.1,
+      "pct": 3.76,
+      "volume": "39.7K",
+      "relvol": 0.012,
+      "catalyst": "No company-specific news found"
+    },
+    {
+      "ticker": "JBS",
+      "company": "JBS N.V.",
+      "price": 13.09,
+      "pct": 3.56,
+      "volume": "45.8K",
+      "relvol": 0.006,
+      "catalyst": "No company-specific news found"
+    },
+    {
+      "ticker": "RELX",
+      "company": "RELX PLC",
+      "price": 41.72,
+      "pct": 3.47,
+      "volume": "68.5K",
+      "relvol": 0.031,
+      "catalyst": "No company-specific news found"
+    },
+    {
+      "ticker": "CPRT",
+      "company": "Copart",
+      "price": 28.68,
+      "pct": 3.28,
+      "volume": "40.5K",
+      "relvol": 0.004,
+      "catalyst": "No fresh catalyst; rebounding after post-earnings slide"
+    },
+    {
+      "ticker": "MGNI",
+      "company": "Magnite",
+      "price": 29.06,
+      "pct": 3.27,
+      "volume": "14.1K",
+      "relvol": 0.006,
+      "catalyst": "Ad-tech sympathy with TTD on YouTube report"
+    }
+  ],
+  "losers": [
+    {
+      "ticker": "FRHC",
+      "company": "Freedom Holding",
+      "price": 87.82,
+      "pct": -49.99,
+      "volume": "68.9K",
+      "relvol": 0.605,
+      "catalyst": "No company news found; Yahoo shows −48.8% — possible thin/bad print, verify at open"
+    },
+    {
+      "ticker": "GWRE",
+      "company": "Guidewire Software",
+      "price": 136.0,
+      "pct": -9.99,
+      "volume": "8.9K",
+      "relvol": 0.007,
+      "catalyst": "Fiscal Q1 beat but Q2 revenue guidance soft; RBC target cut to $175"
+    },
+    {
+      "ticker": "PATH",
+      "company": "UiPath",
+      "price": 10.3,
+      "pct": -9.73,
+      "volume": "1.12M",
+      "relvol": 0.033,
+      "catalyst": "Q3 beat but soft forecast; RBC, Morgan Stanley, Truist, BofA cut targets"
+    },
+    {
+      "ticker": "VEEV",
+      "company": "Veeva Systems",
+      "price": 245.83,
+      "pct": -8.09,
+      "volume": "19.7K",
+      "relvol": 0.013,
+      "catalyst": "Q3 results/outlook; RBC target cut to $310, Evercore to $305"
+    },
+    {
+      "ticker": "CBRS",
+      "company": "Cerebras Systems",
+      "price": 118.0,
+      "pct": -7.83,
+      "volume": "541.7K",
+      "relvol": 0.051,
+      "catalyst": "AI selloff on WSJ OpenAI revenue report"
+    },
+    {
+      "ticker": "ARM",
+      "company": "Arm Holdings",
+      "price": 166.0,
+      "pct": -7.59,
+      "volume": "348.6K",
+      "relvol": 0.06,
+      "catalyst": "AI selloff on OpenAI report; short-seller allegations about SoftBank support (Thu)"
+    },
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "price": 50.97,
+      "pct": -6.68,
+      "volume": "2.67M",
+      "relvol": 0.049,
+      "catalyst": "Neocloud selloff on OpenAI revenue report"
+    },
+    {
+      "ticker": "COHR",
+      "company": "Coherent",
+      "price": 253.31,
+      "pct": -6.2,
+      "volume": "340.5K",
+      "relvol": 0.04,
+      "catalyst": "AI optics selloff on OpenAI report"
+    },
+    {
+      "ticker": "MXL",
+      "company": "MaxLinear",
+      "price": 48.1,
+      "pct": -6.18,
+      "volume": "29.1K",
+      "relvol": 0.009,
+      "catalyst": "AI optics/semis selloff; no company news"
+    },
+    {
+      "ticker": "VICR",
+      "company": "Vicor",
+      "price": 147.5,
+      "pct": -6.04,
+      "volume": "13.9K",
+      "relvol": 0.015,
+      "catalyst": "AI power/semis selloff; no company news"
+    }
+  ],
+  "active_shares": [
+    {
+      "ticker": "NVDA",
+      "price": 144.06,
+      "pct": -4.32,
+      "volume": "20.71M",
+      "relvol": 0.107
+    },
+    {
+      "ticker": "SNDK",
+      "price": 97.93,
+      "pct": -3.15,
+      "volume": "10.75M",
+      "relvol": 0.121
+    },
+    {
+      "ticker": "ANT",
+      "price": 121.0,
+      "pct": -0.03,
+      "volume": "7.40M",
+      "relvol": 0.024
+    },
+    {
+      "ticker": "IREN",
+      "price": 15.72,
+      "pct": -3.56,
+      "volume": "4.61M",
+      "relvol": 0.075
+    },
+    {
+      "ticker": "MSTR",
+      "price": 72.16,
+      "pct": 1.69,
+      "volume": "4.17M",
+      "relvol": 0.187
+    },
+    {
+      "ticker": "INTC",
+      "price": 59.87,
+      "pct": -5.06,
+      "volume": "3.02M",
+      "relvol": 0.025
+    },
+    {
+      "ticker": "IONQ",
+      "price": 33.17,
+      "pct": -4.24,
+      "volume": "2.73M",
+      "relvol": 0.11
+    },
+    {
+      "ticker": "CRWV",
+      "price": 50.97,
+      "pct": -6.68,
+      "volume": "2.67M",
+      "relvol": 0.049
+    },
+    {
+      "ticker": "ORCL",
+      "price": 102.0,
+      "pct": -5.28,
+      "volume": "2.43M",
+      "relvol": 0.069
+    },
+    {
+      "ticker": "MU",
+      "price": 724.58,
+      "pct": -4.8,
+      "volume": "2.25M",
+      "relvol": 0.074
+    }
+  ],
+  "active_dollars": [
+    {
+      "ticker": "NVDA",
+      "dollar_volume": "$2.98B"
+    },
+    {
+      "ticker": "MU",
+      "dollar_volume": "$1.63B"
+    },
+    {
+      "ticker": "SNDK",
+      "dollar_volume": "$1.05B"
+    },
+    {
+      "ticker": "ANT",
+      "dollar_volume": "$896M"
+    },
+    {
+      "ticker": "AMD",
+      "dollar_volume": "$656M"
+    }
+  ],
+  "active_dollars_note": "Pre-market price × pre-market volume (StockAnalysis, ~7:50 a.m. CT) across ~120 large/active quality stocks checked individually; not an exhaustive scan. ETFs excluded.",
+  "penny_gainers": [
+    {
+      "ticker": "EVRL",
+      "company": "Everli Global Holdings",
+      "price": 1.4,
+      "pct": 204.88,
+      "volume": "82.55M",
+      "mcap": "$10.9M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Visa partnership PR (Dec 3); ~$11M cap, volume ~287× average — pump-and-dump pattern risk"
+    },
+    {
+      "ticker": "POLA",
+      "company": "Polar Power",
+      "price": 0.39,
+      "pct": 98.47,
+      "volume": "145.72M",
+      "mcap": "$1.6M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Non-binding MOU with T3 Defense; ~$1.6M cap — likely pump-and-dump pattern"
+    },
+    {
+      "ticker": "EHGO",
+      "company": "Eshallgo",
+      "price": 3.36,
+      "pct": 72.31,
+      "volume": "20.96M",
+      "mcap": "$1.8M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No identifiable news; ~$1.8M cap — likely pump-and-dump pattern"
+    },
+    {
+      "ticker": "MIRA",
+      "company": "MIRA Pharmaceuticals",
+      "price": 0.25,
+      "pct": 64.69,
+      "volume": "102.97M",
+      "mcap": "$6.3M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Preclinical stability data PR for MIRA-55; volume ~117× average"
+    },
+    {
+      "ticker": "OFAL",
+      "company": "OFA Group",
+      "price": 2.55,
+      "pct": 33.51,
+      "volume": "8.34M",
+      "mcap": "$40.0M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Regained Nasdaq bid-price compliance after a 10-for-1 consolidation (Nov 5) — recent reverse split"
+    },
+    {
+      "ticker": "ABTS",
+      "company": "Abits Group",
+      "price": 0.11,
+      "pct": 27.22,
+      "volume": "119.13M",
+      "mcap": "$0.3M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Share consolidation announced Dec 3 — pending reverse split; ~$0.3M cap"
+    },
+    {
+      "ticker": "DPU",
+      "company": "Nexpu Ltd.",
+      "price": 1.04,
+      "pct": 27.16,
+      "volume": "20.44M",
+      "mcap": "$2.5M",
+      "float": "n/a",
+      "flag": true,
+      "note": "AI software agreement PR; ~$2.5M cap (Yahoo lists the ticker under a different name — verify)"
+    },
+    {
+      "ticker": "PLAG",
+      "company": "Planet Green Holdings",
+      "price": 0.5,
+      "pct": 25.01,
+      "volume": "587.9K",
+      "mcap": "$7.0M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No fresh news today; CEO converted shareholder loans into stock (Nov 24)"
+    },
+    {
+      "ticker": "ALVO",
+      "company": "Alvotech",
+      "price": 4.14,
+      "pct": 17.28,
+      "volume": "643.7K",
+      "mcap": "$1.26B",
+      "float": "n/a",
+      "flag": false,
+      "note": "FDA approval of AVT06, its Eylea biosimilar"
+    },
+    {
+      "ticker": "GPRO",
+      "company": "GoPro",
+      "price": 0.58,
+      "pct": 14.62,
+      "volume": "4.74M",
+      "mcap": "$110.4M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No identifiable news"
+    }
+  ],
+  "penny_losers": [
+    {
+      "ticker": "ZCMD",
+      "company": "Zhongchao",
+      "price": 0.16,
+      "pct": -68.52,
+      "volume": "2.49M",
+      "mcap": "$2.3M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Priced $3M registered offering — dilution"
+    },
+    {
+      "ticker": "BCTX",
+      "company": "BriaCell Therapeutics",
+      "price": 1.95,
+      "pct": -39.25,
+      "volume": "231.3K",
+      "mcap": "$27.9M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Priced $6.4M public offering — dilution"
+    },
+    {
+      "ticker": "INV",
+      "company": "Innventure",
+      "price": 0.17,
+      "pct": -39.13,
+      "volume": "28.14M",
+      "mcap": "$28.8M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Filed Chapter 11 (Dec 2) for a court-supervised sale"
+    },
+    {
+      "ticker": "VBIO",
+      "company": "Valion Bio",
+      "price": 1.41,
+      "pct": -35.32,
+      "volume": "8.09M",
+      "mcap": "$1.3M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Exiting/selling CDMO unit; 1-for-4 reverse split (Nov 25)"
+    },
+    {
+      "ticker": "AKAN",
+      "company": "Akanda",
+      "price": 2.01,
+      "pct": -34.74,
+      "volume": "510.3K",
+      "mcap": "$8.1M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Priced $12M convertible preferred offering — dilution"
+    },
+    {
+      "ticker": "FGL",
+      "company": "Founder Group",
+      "price": 0.85,
+      "pct": -27.65,
+      "volume": "949.0K",
+      "mcap": "$2.0M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No identifiable news; reversing Wednesday's >100% spike"
+    },
+    {
+      "ticker": "LOOP",
+      "company": "Loop Industries",
+      "price": 0.16,
+      "pct": -26.29,
+      "volume": "4.29M",
+      "mcap": "$10.4M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No fresh news; giving back gains from Wednesday's contract PR"
+    },
+    {
+      "ticker": "GIXI",
+      "company": "Gix Internet",
+      "price": 3.15,
+      "pct": -23.17,
+      "volume": "141.1K",
+      "mcap": "$9.0M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No fresh news; fading quantum-encryption theme"
+    },
+    {
+      "ticker": "SLGB",
+      "company": "Smart Logistics Global",
+      "price": 0.17,
+      "pct": -19.73,
+      "volume": "853.0K",
+      "mcap": "$9.4M",
+      "float": "n/a",
+      "flag": true,
+      "note": "$100M equity line facility (Nov 30) — dilution risk"
+    },
+    {
+      "ticker": "LICN",
+      "company": "Lichen International",
+      "price": 1.73,
+      "pct": -19.16,
+      "volume": "453.0K",
+      "mcap": "$0.3M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No identifiable news; ~$0.3M cap"
+    }
+  ],
+  "leveraged": [
+    {
+      "ticker": "TQQQ",
+      "underlying": "Nasdaq-100",
+      "leverage": "3x bull",
+      "price": 51.21,
+      "pct": -4.58,
+      "volume": "10.68M",
+      "vol_vs_avg": "0.14x",
+      "underlying_pct": -1.43
+    },
+    {
+      "ticker": "SQQQ",
+      "underlying": "Nasdaq-100",
+      "leverage": "3x bear",
+      "price": 43.31,
+      "pct": 4.61,
+      "volume": "8.80M",
+      "vol_vs_avg": "0.16x",
+      "underlying_pct": -1.43
+    },
+    {
+      "ticker": "TSLL",
+      "underlying": "Tesla",
+      "leverage": "2x bull",
+      "price": 11.61,
+      "pct": -2.68,
+      "volume": "3.88M",
+      "vol_vs_avg": "0.07x",
+      "underlying_pct": -1.36
+    },
+    {
+      "ticker": "TSLQ",
+      "underlying": "Tesla",
+      "leverage": "2x bear",
+      "price": 11.8,
+      "pct": 2.25,
+      "volume": "617.1K",
+      "vol_vs_avg": "0.10x",
+      "underlying_pct": -1.36
+    },
+    {
+      "ticker": "SOXL",
+      "underlying": "ICE Semiconductor index",
+      "leverage": "3x bull",
+      "price": 41.14,
+      "pct": -13.61,
+      "volume": "64.32M",
+      "vol_vs_avg": "0.41x",
+      "underlying_pct": -4.48
+    },
+    {
+      "ticker": "SOXS",
+      "underlying": "ICE Semiconductor index",
+      "leverage": "3x bear",
+      "price": 44.09,
+      "pct": 13.52,
+      "volume": "28.62M",
+      "vol_vs_avg": "0.33x",
+      "underlying_pct": -4.48
+    },
+    {
+      "ticker": "NVDL",
+      "underlying": "Nvidia",
+      "leverage": "2x bull",
+      "price": 12.57,
+      "pct": -8.65,
+      "volume": "6.78M",
+      "vol_vs_avg": "0.26x",
+      "underlying_pct": -4.32
+    },
+    {
+      "ticker": "UPRO",
+      "underlying": "S&P 500",
+      "leverage": "3x bull",
+      "price": 126.25,
+      "pct": -1.14,
+      "volume": "263.0K",
+      "vol_vs_avg": "0.10x",
+      "underlying_pct": -0.33
+    },
+    {
+      "ticker": "SPXU",
+      "underlying": "S&P 500",
+      "leverage": "3x bear",
+      "price": 37.62,
+      "pct": 1.07,
+      "volume": "443.3K",
+      "vol_vs_avg": "0.04x",
+      "underlying_pct": -0.33
+    },
+    {
+      "ticker": "SPXL",
+      "underlying": "S&P 500",
+      "leverage": "3x bull",
+      "price": 241.66,
+      "pct": -1.16,
+      "volume": "139.6K",
+      "vol_vs_avg": "0.07x",
+      "underlying_pct": -0.33
+    },
+    {
+      "ticker": "TNA",
+      "underlying": "Russell 2000",
+      "leverage": "3x bull",
+      "price": 54.76,
+      "pct": 0.68,
+      "volume": "173.6K",
+      "vol_vs_avg": "0.03x",
+      "underlying_pct": 0.16
+    },
+    {
+      "ticker": "TZA",
+      "underlying": "Russell 2000",
+      "leverage": "3x bear",
+      "price": 46.6,
+      "pct": -0.34,
+      "volume": "267.1K",
+      "vol_vs_avg": "0.06x",
+      "underlying_pct": 0.16
+    },
+    {
+      "ticker": "LABU",
+      "underlying": "S&P Biotech (XBI)",
+      "leverage": "3x bull",
+      "price": 272.5,
+      "pct": -0.14,
+      "volume": "6.1K",
+      "vol_vs_avg": "0.02x",
+      "underlying_pct": -0.07
+    },
+    {
+      "ticker": "FNGU",
+      "underlying": "NYSE FANG+",
+      "leverage": "3x bull (ETN)",
+      "price": 20.54,
+      "pct": -4.69,
+      "volume": "103.2K",
+      "vol_vs_avg": "0.04x",
+      "underlying_pct": null
+    },
+    {
+      "ticker": "CONL",
+      "underlying": "Coinbase",
+      "leverage": "2x bull",
+      "price": 1.39,
+      "pct": 0.72,
+      "volume": "2.94M",
+      "vol_vs_avg": "0.14x",
+      "underlying_pct": 0.62
+    },
+    {
+      "ticker": "MSTX",
+      "underlying": "Strategy (MSTR)",
+      "leverage": "2x bull",
+      "price": 3.25,
+      "pct": 1.88,
+      "volume": "5.80M",
+      "vol_vs_avg": "0.64x",
+      "underlying_pct": 1.69
+    }
+  ],
+  "leveraged_drivers": [
+    {
+      "group": "TQQQ / SQQQ",
+      "text": "QQQ −1.4% pre-market as AI names sell off on the WSJ OpenAI revenue report: NVDA −4.3%, AMD/MU −4.8%, MSFT −2.5%."
+    },
+    {
+      "group": "TSLL / TSLQ",
+      "text": "TSLA −1.4% with tech; partial China approval for its driver-assistance system and SpaceX-merger chatter in headlines."
+    },
+    {
+      "group": "SOXL / SOXS",
+      "text": "SOXX −4.5%: broad AI-chip selloff (ARM −7.6%, MRVL −5.2%, INTC −5.1%, LRCX −4.7%, TSM −3.5%)."
+    },
+    {
+      "group": "NVDL",
+      "text": "NVDA −4.3% on concerns that OpenAI's slowing revenue could curb AI compute spending."
+    },
+    {
+      "group": "UPRO / SPXU / SPXL",
+      "text": "SPY −0.3%: tech weakness offset by gains elsewhere after the surprise payroll decline; VIX +5.5% to ~19.5."
+    },
+    {
+      "group": "TNA / TZA",
+      "text": "IWM +0.2%; small caps hold up as yields slip after the soft jobs data."
+    },
+    {
+      "group": "LABU",
+      "text": "XBI roughly flat (−0.1%); Alvotech's FDA biosimilar approval among bright spots."
+    },
+    {
+      "group": "FNGU",
+      "text": "No pre-market quote for FNGS; FANG+ members mixed (NVDA −4.3%, MSFT −2.5%, META +1.1%, AAPL +0.6%)."
+    },
+    {
+      "group": "CONL / MSTX",
+      "text": "Bitcoin steady near $52K after Thursday's plunge; COIN +0.6%, MSTR +1.7%."
+    }
+  ],
+  "leveraged_note": "Pre-market price, % change and volume (StockAnalysis, ~7:50 a.m. CT) vs Thursday's close. vol_vs_avg = pre-market volume ÷ 3-month average daily volume (Yahoo). Underlying % is the pre-market move of QQQ, TSLA, SOXX (proxy for the ICE Semi index), NVDA, SPY, IWM, XBI, FNGS, COIN and MSTR.",
+  "unusual": [
+    {
+      "ticker": "EVRL",
+      "relvol": 287.4,
+      "pct": 204.88,
+      "reason": "82.5M pre-market shares vs ~287K 3-mo ADV on a ~$11M market cap (under $5)"
+    },
+    {
+      "ticker": "MIRA",
+      "relvol": 116.6,
+      "pct": 64.69,
+      "reason": "103M pre-market shares vs ~883K ADV (under $5)"
+    },
+    {
+      "ticker": "ABTS",
+      "relvol": 62.7,
+      "pct": 27.22,
+      "reason": "119M pre-market shares vs ~1.9M ADV; pending share consolidation (under $5)"
+    },
+    {
+      "ticker": "POLA",
+      "relvol": 29.5,
+      "pct": 98.47,
+      "reason": "146M pre-market shares vs ~4.9M ADV on a defense MOU (under $5)"
+    },
+    {
+      "ticker": "FRHC",
+      "relvol": 0.605,
+      "pct": -49.99,
+      "reason": "69K pre-market shares, ~60% of a full day's average, on a −50% move with no news found"
+    }
+  ],
+  "unusual_options": "n/a (no options-flow source available). No quality (≥$5, ≥$2B) stock reached 3x relative volume pre-market; FRHC is closest at ~0.6x of a full day's average, MSTX ~0.64x among leveraged ETFs.",
+  "earnings": {
+    "before_open": [
+      {
+        "ticker": "S",
+        "company": "SentinelOne",
+        "estimate": "n/a",
+        "reaction": "+9.1%",
+        "note": "Reported Thu after close: Q3 beat, record net new ARR expected in FY27"
+      },
+      {
+        "ticker": "DOCU",
+        "company": "DocuSign",
+        "estimate": "n/a",
+        "reaction": "+8.8%",
+        "note": "Reported Thu after close; analyst targets raised"
+      },
+      {
+        "ticker": "CHPT",
+        "company": "ChargePoint",
+        "estimate": "n/a",
+        "reaction": "+26.0%",
+        "note": "Reported Thu after close: fiscal Q3 loss narrowed, revenue up (under $2B cap)"
+      },
+      {
+        "ticker": "AGX",
+        "company": "Argan",
+        "estimate": "n/a",
+        "reaction": "+5.5% (thin)",
+        "note": "Reported Thu after close: record revenue"
+      },
+      {
+        "ticker": "ULTA",
+        "company": "Ulta Beauty",
+        "estimate": "n/a",
+        "reaction": "+1.9%",
+        "note": "Reported Thu after close; Morgan Stanley target to $700"
+      },
+      {
+        "ticker": "IOT",
+        "company": "Samsara",
+        "estimate": "n/a",
+        "reaction": "+0.7%",
+        "note": "Reported Thu after close: ARR growth accelerated to 30%"
+      },
+      {
+        "ticker": "VEEV",
+        "company": "Veeva Systems",
+        "estimate": "n/a",
+        "reaction": "−8.1%",
+        "note": "Reported Thu after close; targets cut"
+      },
+      {
+        "ticker": "PATH",
+        "company": "UiPath",
+        "estimate": "n/a",
+        "reaction": "−9.7%",
+        "note": "Reported Thu after close: beat but soft forecast"
+      },
+      {
+        "ticker": "GWRE",
+        "company": "Guidewire Software",
+        "estimate": "n/a",
+        "reaction": "−10.0%",
+        "note": "Reported Thu after close: soft Q2 revenue guidance"
+      }
+    ],
+    "after_close": []
+  },
+  "watchlist": {
+    "criteria": [
+      "Price ≥ $5 and market cap ≥ $2B",
+      "Pre-market gap ≥ +3% (gap up) or ≤ −3% (gap down) vs prior close",
+      "Confirmed news catalyst: earnings/guidance, M&A, analyst action, FDA/trial data, or major contract",
+      "Pre-market volume ≥ 100K shares; relative volume ≥ 3× preferred where available",
+      "Excluded: dilution/offering filings, reverse split in last 90 days, OTC listings, no identifiable news",
+      "Up to 10 names, ranked by absolute gap size"
+    ],
+    "items": [
+      {
+        "ticker": "PATH",
+        "company": "UiPath",
+        "direction": "down",
+        "prior_close": 11.41,
+        "premarket_price": 10.3,
+        "gap_pct": -9.73,
+        "relvol": 0.033,
+        "catalyst": "Q3 results beat but forecast soft; RBC, Morgan Stanley, Truist and BofA cut targets",
+        "risk": "Stock already down about a third this year"
+      },
+      {
+        "ticker": "S",
+        "company": "SentinelOne",
+        "direction": "up",
+        "prior_close": 26.58,
+        "premarket_price": 29.0,
+        "gap_pct": 9.1,
+        "relvol": 0.076,
+        "catalyst": "Fiscal Q3 beat; record FY27 net new ARR outlook; Wedbush, Deutsche Bank, Morgan Stanley raised targets",
+        "risk": "Gapping up against a weak tech tape"
+      },
+      {
+        "ticker": "VSXY",
+        "company": "Victoria's Secret & Co.",
+        "direction": "up",
+        "prior_close": 69.26,
+        "premarket_price": 72.93,
+        "gap_pct": 5.3,
+        "relvol": 0.069,
+        "catalyst": "UBS upgrade to Buy, $110 target",
+        "risk": "Rebound after an ~28% two-day drop on earnings"
+      }
+    ],
+    "excluded": "Sector-wide AI selloff on the WSJ OpenAI revenue report, no company catalyst of a listed type: CBRS (−7.8%), ARM (−7.6%), CRWV (−6.7%), COHR (−6.2%), AXTI (−5.8%), CRDO (−5.8%), NBIS (−5.4%), ORCL (−5.3%), AAOI (−5.3%), MRVL (−5.2%), INTC (−5.1%), MU (−4.8%), AMD (−4.8%), NVDA (−4.3%), IONQ (−4.2%), IREN (−3.6%), QBTS (−3.7%), RGTI (−3.6%). Not a listed catalyst type: TTD (+10.7%, media report on YouTube ad inventory). Debt offering: WULF (−5.0%, reported $5B bond sale). Pre-market volume <100K: DOCU (+8.8%, 98K), GWRE (−10.0%, 9K), VEEV (−8.1%, 20K), CGON (+4.4%, 8K), AGX (+5.5%, 2K). No identifiable news: FRHC (−50%, 69K), DIOD (−8.2%), MXL (−6.2%), VICR (−6.0%), CGAU (+5.4%). Under $2B cap: CHPT (+26%), PD (+14%). Under $5: ALVO (+17%, FDA approval). Suspect data: AMAT (quote identical to AVGO).",
+    "empty_reason": "",
+    "price_label": "Pre-mkt",
+    "move_label": "Gap",
+    "subtitle": "PRE-MARKET screen at ~7:50 a.m. CT: gap = pre-market price vs Thursday's close (StockAnalysis, cross-checked with Yahoo); rel vol = pre-market volume ÷ 3-month ADV; catalysts checked against Yahoo news headlines (MT Newswires, Investing.com, IBD, Stocktwits)."
+  }
+}
