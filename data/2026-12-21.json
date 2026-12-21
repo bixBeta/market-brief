@@ -1,0 +1,1014 @@
+{
+  "date": "2026-12-21",
+  "weekday": "Monday",
+  "session": "REGULAR SESSION",
+  "generated_at": "2026-12-21T12:54:30-06:00",
+  "data_as_of": "Intraday quotes from Yahoo Finance screener and quote API read in the Mac's built-in browser ~12:50 p.m. CT Mon Dec 21 (futures/DXY/WTI/gold ~12:40 p.m. CT; Russell 2000/VIX/10Y ~12:35 p.m. CT; bitcoin 24h ~12:50 p.m. CT); prior closes Fri Dec 18",
+  "headline": "The S&P 500 is up 0.5% at midday on megacap gains, while new Nasdaq-100 member Anthropic falls 7% and chip-equipment stocks slide after the Senate passed tighter AI-chip export controls.",
+  "snapshot": [
+    {
+      "name": "S&P 500",
+      "level": "7,339.83",
+      "change": "+38.50",
+      "pct": 0.53
+    },
+    {
+      "name": "Nasdaq-100",
+      "level": "27,818.96",
+      "change": "−7.81",
+      "pct": -0.03
+    },
+    {
+      "name": "Dow",
+      "level": "49,753.76",
+      "change": "+179.13",
+      "pct": 0.36
+    },
+    {
+      "name": "Russell 2000",
+      "level": "2,693.92",
+      "change": "+6.75",
+      "pct": 0.25
+    },
+    {
+      "name": "S&P 500 futures (Mar)",
+      "level": "7,403.75",
+      "change": "+31.75",
+      "pct": 0.43
+    },
+    {
+      "name": "Nasdaq-100 futures (Mar)",
+      "level": "28,109.75",
+      "change": "−8.50",
+      "pct": -0.03
+    },
+    {
+      "name": "VIX",
+      "level": "17.23",
+      "change": "−0.16",
+      "pct": -0.92
+    },
+    {
+      "name": "10Y yield",
+      "level": "5.016%",
+      "change": "+0.037 pt",
+      "pct": 0.74
+    },
+    {
+      "name": "DXY",
+      "level": "106.17",
+      "change": "−0.12",
+      "pct": -0.11
+    },
+    {
+      "name": "WTI crude",
+      "level": "81.49",
+      "change": "+0.80",
+      "pct": 0.99
+    },
+    {
+      "name": "Gold",
+      "level": "3,638.10",
+      "change": "−39.80",
+      "pct": -1.08
+    },
+    {
+      "name": "Bitcoin",
+      "level": "44,833",
+      "change": "−2,004 (24h)",
+      "pct": -4.28
+    }
+  ],
+  "cash_close": [
+    {
+      "name": "S&P 500 (Fri Dec 18 close)",
+      "level": "7,301.33",
+      "pct": null
+    },
+    {
+      "name": "Nasdaq-100 (Fri Dec 18 close)",
+      "level": "27,826.76",
+      "pct": null
+    },
+    {
+      "name": "Dow (Fri Dec 18 close)",
+      "level": "49,574.63",
+      "pct": null
+    },
+    {
+      "name": "Russell 2000 (Fri Dec 18 close)",
+      "level": "2,687.17",
+      "pct": null
+    }
+  ],
+  "drivers": "Stocks are modestly higher at the start of a holiday-shortened week (early close Thursday, closed Friday), trying to extend their best three-day run since early 2025. Megacaps lead: Alphabet is up ~2.7% after debuting its Gemini Helium model, and Microsoft, Meta and Amazon are up 1.5–1.7%. That gain is offset in the Nasdaq-100 by Anthropic, down ~7% in its first session as an index member (added with GM, Hilton, Kimberly-Clark and Medline; CoreWeave, Alnylam, DexCom, Microchip and Old Dominion were removed). The Motley Fool ties Anthropic's drop to plans to restrict use of its most advanced models. Chips are mixed: the Senate on Sunday passed a package tightening AI-chip export controls, now headed to the House; Nvidia is flat to slightly higher, but KLA, Applied Materials and Lam are down ~5% and SOXX ~2%. Power and nuclear names are strong after Amazon signed a 20-year power deal with Vistra and backed a 12-reactor X-energy study. Rates remain the overhang: the 10-year is back above 5% for the first time in two weeks, markets price a January Fed hike at ~80% (El-Erian/Benzinga), and crude is up ~1% on Middle East attacks; gold is down ~1% and bitcoin ~4%. No Fed speakers were found on today's schedule.",
+  "calendar": [
+    {
+      "time": "7:30 a.m.",
+      "event": "Chicago Fed National Activity Index, November",
+      "detail": "Result not checked"
+    },
+    {
+      "time": "Tue 9:00 a.m.",
+      "event": "Conference Board consumer confidence, December; Richmond Fed index",
+      "detail": "20-year note auction at 12:00 p.m."
+    },
+    {
+      "time": "Wed 7:30 a.m.",
+      "event": "November PCE/core PCE, personal income and spending, durable goods; Q3 GDP (third estimate)",
+      "detail": "Main data event of the week"
+    },
+    {
+      "time": "Wed 9:00 a.m.",
+      "event": "New home sales, November",
+      "detail": ""
+    },
+    {
+      "time": "Thu 7:30 a.m.",
+      "event": "Weekly jobless claims",
+      "detail": "Stocks close early at 12:00 p.m. CT; bonds at 1:00 p.m. CT"
+    },
+    {
+      "time": "Fri Dec 25",
+      "event": "US markets closed (Christmas)",
+      "detail": ""
+    },
+    {
+      "time": "Today",
+      "event": "Nasdaq-100 annual reconstitution and S&P 500 changes effective",
+      "detail": "NDX adds ANT, GM, HLT, KMB, MDLN; S&P 500 adds Cheniere and Roivant"
+    },
+    {
+      "time": "Earnings",
+      "event": "No notable reports today",
+      "detail": "Tue: Paychex before open, KB Home after close"
+    }
+  ],
+  "notes": [
+    "The run fired at 12:49 p.m. CT, about five hours after the usual pre-market slot, so the session is REGULAR SESSION. Movers are intraday moves vs Friday's (Dec 18) close, read live from Yahoo's screener and quote API in the Mac's built-in browser.",
+    "Quality universe: US-listed (NYSE/Nasdaq/NYSE American/Cboe) equities, price ≥ $5, market cap ≥ $2B, day volume ≥ 100K (1,761 names). The unfiltered Yahoo list was dominated by stale OTC foreign quotes, so OTC listings were excluded.",
+    "Gap watchlist (regular session): gap = today's opening price vs Friday's close (Yahoo); the 'Pre-mkt' column holds the opening price. Rel vol = intraday volume ÷ 3-month average daily volume, so values are fractions of a full day.",
+    "Watchlist judgment calls follow Friday's rules: peer read-throughs and product launches are not counted as company catalysts. VKTX (gap −16.2%) was excluded because its catalyst is AbbVie's deal with another company. GOOGL (gap +4.2%) was excluded because Gemini Helium is a product launch, not a listed catalyst type.",
+    "Under-$5 lists: Yahoo screener, NYSE/Nasdaq/NYSE American, ≥500K shares. Warrants (XRXDW, BESS-WT) and ANTD (a leveraged Anthropic ETF Yahoo tagged as equity) were excluded. 'News not checked' means no search was run for that ticker; float was not available.",
+    "Leveraged ETFs: vol_vs_avg uses the 3-month average (30-day not available). SOXX is the proxy for the ICE Semiconductor index and FNGS for NYSE FANG+.",
+    "Most active by dollar volume = price × intraday volume across the top 30 by share volume plus the megacaps (AAPL, MSFT, AMZN, META, AVGO, AMD); not an exhaustive scan.",
+    "Friday's cash-index % changes weren't captured, so cash_close pct is null.",
+    "CNBC's movers page was blocked (403) on both WebFetch and the Mac browser. Catalysts were checked against Yahoo Finance headlines (Yahoo search API), StockTitan, Motley Fool, Benzinga, aktiencheck and everhint.",
+    "No earnings of note were scheduled today (Investrade weekly calendar)."
+  ],
+  "sources": [
+    "Yahoo Finance screener and v7 quote API (Dec 21, ~12:35–12:50 p.m. CT)",
+    "Yahoo Finance headline search per ticker (Dec 18–21)",
+    "StockTitan 'Stock Market Today Live, December 21, 2026' (updated 7:08 a.m. CT)",
+    "Motley Fool 'Stock Market Midday, Dec. 21' (11:18 a.m. CT)",
+    "Benzinga pre-market report (Dec 21); aktiencheck 'Wall Street today, 12/21'; Yahoo Finance live blog (Dec 21)",
+    "Yahoo Finance: 'Viking Therapeutics plunges 21% as AbbVie obesity deal dents takeover hopes' (Dec 21)",
+    "everhint analyst ratings and market news (Dec 21); Investrade weekly event calendar (Dec 21–25)"
+  ],
+  "gainers": [
+    {
+      "ticker": "ASTS",
+      "company": "AST SpaceMobile",
+      "price": 32.88,
+      "pct": 16.93,
+      "volume": "42.59M",
+      "relvol": 2.54,
+      "catalyst": "Named first partner in a new US satellite-mobile JV of AT&T, Verizon and T-Mobile"
+    },
+    {
+      "ticker": "AGLT",
+      "company": "Agility Robotics",
+      "price": 15.23,
+      "pct": 12.9,
+      "volume": "6.42M",
+      "relvol": 1.7,
+      "catalyst": "Weekend report: targets 2027 Digit 5 deliveries with $300M in committed orders"
+    },
+    {
+      "ticker": "ONDS",
+      "company": "Ondas Holdings",
+      "price": 5.22,
+      "pct": 11.54,
+      "volume": "48.57M",
+      "relvol": 1.04,
+      "catalyst": "Army counter-drone contract selection (DZYNE); Oppenheimer called it a 'massive win'"
+    },
+    {
+      "ticker": "U",
+      "company": "Unity Software",
+      "price": 55.06,
+      "pct": 10.25,
+      "volume": "12.08M",
+      "relvol": 1.08,
+      "catalyst": "No company-specific news found; gaming peers (RBLX) higher"
+    },
+    {
+      "ticker": "HAWK",
+      "company": "HawkEye 360",
+      "price": 22.36,
+      "pct": 9.55,
+      "volume": "1.28M",
+      "relvol": 0.75,
+      "catalyst": "Announced $135M of global deals"
+    },
+    {
+      "ticker": "RBLX",
+      "company": "Roblox",
+      "price": 78.365,
+      "pct": 9.07,
+      "volume": "11.03M",
+      "relvol": 0.98,
+      "catalyst": "Oppenheimer raised PT to $84 from $55 (Outperform), citing December engagement surge"
+    },
+    {
+      "ticker": "HSAI",
+      "company": "Hesai Group",
+      "price": 17.405,
+      "pct": 8.85,
+      "volume": "2.18M",
+      "relvol": 1.36,
+      "catalyst": "Expanded lidar supply agreement with AI robotics firm Sharpa"
+    },
+    {
+      "ticker": "RIVN",
+      "company": "Rivian Automotive",
+      "price": 13.655,
+      "pct": 8.63,
+      "volume": "28.57M",
+      "relvol": 0.96,
+      "catalyst": "No new company news found; extending month-long rebound"
+    },
+    {
+      "ticker": "PS",
+      "company": "Pershing Square",
+      "price": 37.68,
+      "pct": 8.53,
+      "volume": "517.9K",
+      "relvol": 0.76,
+      "catalyst": "Citi upgraded to Buy from Sell, PT $45"
+    },
+    {
+      "ticker": "XPEV",
+      "company": "XPeng",
+      "price": 10.1214,
+      "pct": 8.25,
+      "volume": "9.58M",
+      "relvol": 1.16,
+      "catalyst": "No company-specific news found; China EV ADRs higher"
+    }
+  ],
+  "losers": [
+    {
+      "ticker": "VKTX",
+      "company": "Viking Therapeutics",
+      "price": 28.35,
+      "pct": -26.9,
+      "volume": "13.42M",
+      "relvol": 2.14,
+      "catalyst": "AbbVie licensed Raynovent's obesity drug RAY1225 ($150M upfront, up to $2.05B milestones), denting Viking takeover hopes"
+    },
+    {
+      "ticker": "COCO",
+      "company": "Vita Coco",
+      "price": 56.37,
+      "pct": -10.5,
+      "volume": "1.15M",
+      "relvol": 0.92,
+      "catalyst": "No negative news found; BTIG reiterated Buy over the weekend"
+    },
+    {
+      "ticker": "MBX",
+      "company": "MBX Biosciences",
+      "price": 71.095,
+      "pct": -9.92,
+      "volume": "1.24M",
+      "relvol": 1.58,
+      "catalyst": "No company-specific news found"
+    },
+    {
+      "ticker": "ALAB",
+      "company": "Astera Labs",
+      "price": 219.17,
+      "pct": -8.91,
+      "volume": "2.76M",
+      "relvol": 0.58,
+      "catalyst": "No company news found; semis weak after Senate passed tighter AI-chip export controls"
+    },
+    {
+      "ticker": "ELF",
+      "company": "e.l.f. Beauty",
+      "price": 103.01,
+      "pct": -7.86,
+      "volume": "879.1K",
+      "relvol": 0.66,
+      "catalyst": "No company-specific news found"
+    },
+    {
+      "ticker": "IQMX",
+      "company": "IQM Quantum Computers",
+      "price": 13.31,
+      "pct": -7.51,
+      "volume": "849.1K",
+      "relvol": 1.4,
+      "catalyst": "No new news found; giving back part of Friday's ~54% surge"
+    },
+    {
+      "ticker": "ANT",
+      "company": "Anthropic",
+      "price": 144.3,
+      "pct": -6.95,
+      "volume": "161.49M",
+      "relvol": 0.68,
+      "catalyst": "First session in the Nasdaq-100; Motley Fool cites plans to restrict use of its most advanced models"
+    },
+    {
+      "ticker": "APLD",
+      "company": "Applied Digital",
+      "price": 11.4355,
+      "pct": -6.8,
+      "volume": "20.34M",
+      "relvol": 0.75,
+      "catalyst": "Weekend report of new $1.49B borrowing at 8.5%; AI-infrastructure names weak"
+    },
+    {
+      "ticker": "FIVE",
+      "company": "Five Below",
+      "price": 181.94,
+      "pct": -6.71,
+      "volume": "1.04M",
+      "relvol": 1.0,
+      "catalyst": "No company-specific news found"
+    },
+    {
+      "ticker": "KSS",
+      "company": "Kohl's",
+      "price": 21.98,
+      "pct": -6.63,
+      "volume": "2.18M",
+      "relvol": 0.5,
+      "catalyst": "No company-specific news found"
+    }
+  ],
+  "active_shares": [
+    {
+      "ticker": "ANT",
+      "price": 144.29,
+      "pct": -6.95,
+      "volume": "161.50M",
+      "relvol": 0.68
+    },
+    {
+      "ticker": "NVDA",
+      "price": 141.65,
+      "pct": 0.3,
+      "volume": "153.51M",
+      "relvol": 0.68
+    },
+    {
+      "ticker": "SNDK",
+      "price": 91.605,
+      "pct": -0.77,
+      "volume": "72.01M",
+      "relvol": 0.76
+    },
+    {
+      "ticker": "SPCX",
+      "price": 151.882,
+      "pct": -1.38,
+      "volume": "63.55M",
+      "relvol": 0.61
+    },
+    {
+      "ticker": "ONDS",
+      "price": 5.215,
+      "pct": 11.43,
+      "volume": "48.58M",
+      "relvol": 1.04
+    },
+    {
+      "ticker": "IREN",
+      "price": 13.905,
+      "pct": -1.94,
+      "volume": "47.93M",
+      "relvol": 0.71
+    },
+    {
+      "ticker": "INTC",
+      "price": 58.355,
+      "pct": -0.76,
+      "volume": "45.48M",
+      "relvol": 0.38
+    },
+    {
+      "ticker": "ASTS",
+      "price": 32.88,
+      "pct": 16.93,
+      "volume": "42.59M",
+      "relvol": 2.54
+    },
+    {
+      "ticker": "F",
+      "price": 12.2814,
+      "pct": 3.55,
+      "volume": "38.95M",
+      "relvol": 0.82
+    },
+    {
+      "ticker": "SOFI",
+      "price": 13.185,
+      "pct": 0.42,
+      "volume": "32.00M",
+      "relvol": 0.6
+    }
+  ],
+  "active_dollars": [
+    {
+      "ticker": "ANT",
+      "dollar_volume": "$23.3B"
+    },
+    {
+      "ticker": "NVDA",
+      "dollar_volume": "$21.7B"
+    },
+    {
+      "ticker": "MU",
+      "dollar_volume": "$15.7B"
+    },
+    {
+      "ticker": "SPCX",
+      "dollar_volume": "$9.7B"
+    },
+    {
+      "ticker": "TSLA",
+      "dollar_volume": "$7.0B"
+    }
+  ],
+  "active_dollars_note": "Price × intraday volume (Yahoo, ~12:50 p.m. CT) across the top 30 quality stocks by share volume plus AAPL, MSFT, AMZN, META, AVGO and AMD; not an exhaustive scan. ETFs excluded.",
+  "penny_gainers": [
+    {
+      "ticker": "DOGZ",
+      "company": "Dogness (International)",
+      "price": 1.02,
+      "pct": 125.1,
+      "volume": "151.06M",
+      "mcap": "$18.0M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No identifiable news found; >100% spike, ~54x 3-mo ADV; pump-and-dump risk pattern"
+    },
+    {
+      "ticker": "VRAX",
+      "company": "Virax Biolabs",
+      "price": 0.61,
+      "pct": 79.94,
+      "volume": "48.84M",
+      "mcap": "$0.2M",
+      "float": "n/a",
+      "flag": true,
+      "note": "News not checked; ~0.3M shares outstanding (very low float); ~98x 3-mo ADV"
+    },
+    {
+      "ticker": "MYND",
+      "company": "Mynd.ai",
+      "price": 1.31,
+      "pct": 69.66,
+      "volume": "94.74M",
+      "mcap": "$8.3M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Proposed $12.5M equity settlement with majority shareholder NetDragon (share issuance); ~96x ADV"
+    },
+    {
+      "ticker": "AMOD",
+      "company": "Alpha Modus Holdings",
+      "price": 0.096,
+      "pct": 66.35,
+      "volume": "829.95M",
+      "mcap": "$6.1M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No identifiable news found; sub-$0.10 price; 830M shares traded"
+    },
+    {
+      "ticker": "CSAI",
+      "company": "Cloudastructure",
+      "price": 1.46,
+      "pct": 45.68,
+      "volume": "22.35M",
+      "mcap": "$3.1M",
+      "float": "n/a",
+      "flag": true,
+      "note": "News not checked; ~2.1M shares outstanding"
+    },
+    {
+      "ticker": "KITT",
+      "company": "Nauticus Robotics",
+      "price": 0.99,
+      "pct": 39.75,
+      "volume": "5.75M",
+      "mcap": "$2.6M",
+      "float": "n/a",
+      "flag": true,
+      "note": "News not checked; ~2.6M shares outstanding"
+    },
+    {
+      "ticker": "DXLG",
+      "company": "Destination XL Group",
+      "price": 0.54,
+      "pct": 35.15,
+      "volume": "51.09M",
+      "mcap": "$30.2M",
+      "float": "n/a",
+      "flag": true,
+      "note": "FullBeauty lenders committed to a tender for up to 23.5M shares at $0.85 if merger closes; special meeting adjourned"
+    },
+    {
+      "ticker": "SANA",
+      "company": "Sana Biotechnology",
+      "price": 3.04,
+      "pct": 34.25,
+      "volume": "9.49M",
+      "mcap": "$909.5M",
+      "float": "n/a",
+      "flag": true,
+      "note": "FDA cleared IND for type 1 diabetes cell therapy SC451; also priced a $100M registered direct offering (dilution)"
+    },
+    {
+      "ticker": "JAGU",
+      "company": "Jaguar Uranium",
+      "price": 0.54,
+      "pct": 32.4,
+      "volume": "1.14M",
+      "mcap": "$10.9M",
+      "float": "n/a",
+      "flag": true,
+      "note": "News not checked"
+    },
+    {
+      "ticker": "OXBR",
+      "company": "Oxbridge Re Holdings",
+      "price": 0.53,
+      "pct": 31.54,
+      "volume": "3.96M",
+      "mcap": "$4.3M",
+      "float": "n/a",
+      "flag": true,
+      "note": "News not checked"
+    }
+  ],
+  "penny_losers": [
+    {
+      "ticker": "NSTR",
+      "company": "NorthStar Earth & Space",
+      "price": 0.35,
+      "pct": -72.89,
+      "volume": "5.57M",
+      "mcap": "$14.4M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Canadian government agency halted service call-ups"
+    },
+    {
+      "ticker": "CRIS",
+      "company": "Curis",
+      "price": 0.8,
+      "pct": -69.23,
+      "volume": "1.08M",
+      "mcap": "$0.6M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Strategic-alternatives review and Nasdaq delisting determination"
+    },
+    {
+      "ticker": "OMSW",
+      "company": "Ohmyswift",
+      "price": 0.23,
+      "pct": -59.57,
+      "volume": "175.14M",
+      "mcap": "$8.3M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No identifiable news; unwinding Friday's >100% pre-market spike; pump-and-dump pattern"
+    },
+    {
+      "ticker": "HCAI",
+      "company": "Huachen AI Parking Management",
+      "price": 0.076,
+      "pct": -51.03,
+      "volume": "22.19M",
+      "mcap": "$0.0M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Closed a $4.0M public offering (dilution)"
+    },
+    {
+      "ticker": "EJH",
+      "company": "E-Home Household Service",
+      "price": 0.15,
+      "pct": -37.98,
+      "volume": "1.83M",
+      "mcap": "$11.2M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Fell despite news accelerating a RMB1.5B agreement; ~75M shares outstanding"
+    },
+    {
+      "ticker": "FFTT",
+      "company": "Masonglory",
+      "price": 0.28,
+      "pct": -34.75,
+      "volume": "3.83M",
+      "mcap": "$1.0M",
+      "float": "n/a",
+      "flag": true,
+      "note": "News not checked"
+    },
+    {
+      "ticker": "JUNS",
+      "company": "Jupiter Neurosciences",
+      "price": 2.15,
+      "pct": -32.81,
+      "volume": "7.49M",
+      "mcap": "$2.8M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Unwinding Friday's >200% spike; $80M private placement tied to acquisition (dilution)"
+    },
+    {
+      "ticker": "RNAZ",
+      "company": "TransCode Therapeutics",
+      "price": 0.85,
+      "pct": -32.0,
+      "volume": "878.5K",
+      "mcap": "$14.7M",
+      "float": "n/a",
+      "flag": true,
+      "note": "News not checked; ~20x 3-mo ADV"
+    },
+    {
+      "ticker": "HEPS",
+      "company": "D-Market (Hepsiburada)",
+      "price": 1.67,
+      "pct": -30.66,
+      "volume": "7.73M",
+      "mcap": "$716.3M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Board approved Nasdaq delisting of ADSs (~Jan 7, 2027) and SEC deregistration"
+    },
+    {
+      "ticker": "LVWR",
+      "company": "LiveWire Group",
+      "price": 0.14,
+      "pct": -29.88,
+      "volume": "9.25M",
+      "mcap": "$29.3M",
+      "float": "n/a",
+      "flag": true,
+      "note": "News not checked; price far below historical range, check for corporate action"
+    }
+  ],
+  "leveraged": [
+    {
+      "ticker": "TQQQ",
+      "underlying": "Nasdaq-100",
+      "leverage": "3x bull",
+      "price": 53.8,
+      "pct": -0.15,
+      "volume": "55.84M",
+      "vol_vs_avg": "0.65x",
+      "underlying_pct": -0.06
+    },
+    {
+      "ticker": "SQQQ",
+      "underlying": "Nasdaq-100",
+      "leverage": "3x bear",
+      "price": 39.52,
+      "pct": 0.15,
+      "volume": "32.46M",
+      "vol_vs_avg": "0.56x",
+      "underlying_pct": -0.06
+    },
+    {
+      "ticker": "TSLL",
+      "underlying": "Tesla",
+      "leverage": "2x bull",
+      "price": 9.98,
+      "pct": 0.35,
+      "volume": "27.27M",
+      "vol_vs_avg": "0.54x",
+      "underlying_pct": 0.11
+    },
+    {
+      "ticker": "TSLQ",
+      "underlying": "Tesla",
+      "leverage": "2x bear",
+      "price": 10.99,
+      "pct": -0.27,
+      "volume": "5.42M",
+      "vol_vs_avg": "0.85x",
+      "underlying_pct": 0.11
+    },
+    {
+      "ticker": "SOXL",
+      "underlying": "ICE Semiconductor",
+      "leverage": "3x bull",
+      "price": 42.61,
+      "pct": -5.89,
+      "volume": "148.75M",
+      "vol_vs_avg": "0.76x",
+      "underlying_pct": -2.05
+    },
+    {
+      "ticker": "SOXS",
+      "underlying": "ICE Semiconductor",
+      "leverage": "3x bear",
+      "price": 34.39,
+      "pct": 5.9,
+      "volume": "82.18M",
+      "vol_vs_avg": "0.85x",
+      "underlying_pct": -2.05
+    },
+    {
+      "ticker": "NVDL",
+      "underlying": "Nvidia",
+      "leverage": "2x bull",
+      "price": 11.73,
+      "pct": 0.56,
+      "volume": "50.26M",
+      "vol_vs_avg": "1.43x",
+      "underlying_pct": 0.32
+    },
+    {
+      "ticker": "UPRO",
+      "underlying": "S&P 500",
+      "leverage": "3x bull",
+      "price": 122.85,
+      "pct": 1.39,
+      "volume": "2.82M",
+      "vol_vs_avg": "1.05x",
+      "underlying_pct": 0.47
+    },
+    {
+      "ticker": "SPXU",
+      "underlying": "S&P 500",
+      "leverage": "3x bear",
+      "price": 37.79,
+      "pct": -1.4,
+      "volume": "3.71M",
+      "vol_vs_avg": "0.38x",
+      "underlying_pct": 0.47
+    },
+    {
+      "ticker": "SPXL",
+      "underlying": "S&P 500",
+      "leverage": "3x bull",
+      "price": 223.99,
+      "pct": 1.44,
+      "volume": "1.40M",
+      "vol_vs_avg": "0.59x",
+      "underlying_pct": 0.47
+    },
+    {
+      "ticker": "TNA",
+      "underlying": "Russell 2000",
+      "leverage": "3x bull",
+      "price": 49.13,
+      "pct": 0.69,
+      "volume": "1.35M",
+      "vol_vs_avg": "0.27x",
+      "underlying_pct": 0.25
+    },
+    {
+      "ticker": "TZA",
+      "underlying": "Russell 2000",
+      "leverage": "3x bear",
+      "price": 50.84,
+      "pct": -0.69,
+      "volume": "963.5K",
+      "vol_vs_avg": "0.22x",
+      "underlying_pct": 0.25
+    },
+    {
+      "ticker": "LABU",
+      "underlying": "S&P Biotech (XBI)",
+      "leverage": "3x bull",
+      "price": 240.43,
+      "pct": 0.09,
+      "volume": "140.1K",
+      "vol_vs_avg": "0.38x",
+      "underlying_pct": 0.12
+    },
+    {
+      "ticker": "FNGU",
+      "underlying": "NYSE FANG+",
+      "leverage": "3x bull",
+      "price": 24.48,
+      "pct": 3.99,
+      "volume": "2.05M",
+      "vol_vs_avg": "0.70x",
+      "underlying_pct": 1.47
+    },
+    {
+      "ticker": "CONL",
+      "underlying": "Coinbase",
+      "leverage": "2x bull",
+      "price": 1.31,
+      "pct": 6.51,
+      "volume": "23.37M",
+      "vol_vs_avg": "1.12x",
+      "underlying_pct": 3.9
+    },
+    {
+      "ticker": "MSTX",
+      "underlying": "Strategy (MSTR)",
+      "leverage": "2x bull",
+      "price": 2.06,
+      "pct": -0.44,
+      "volume": "11.86M",
+      "vol_vs_avg": "1.00x",
+      "underlying_pct": -0.3
+    }
+  ],
+  "leveraged_drivers": [
+    {
+      "group": "TQQQ / SQQQ",
+      "text": "QQQ flat (−0.06%): megacaps up (GOOGL +2.7%, MSFT +1.7%, META +1.7%, AMZN +1.5%) offset by Anthropic −7%, AMD −2.6% and chip-equipment losses."
+    },
+    {
+      "group": "TSLL / TSLQ",
+      "text": "TSLA +0.1% near $394 after a ~14% run last week; no new company catalyst found."
+    },
+    {
+      "group": "SOXL / SOXS",
+      "text": "SOXX −2.1%: the Senate passed tighter AI-chip export controls (now to the House); KLAC −5.0%, AMAT −4.8%, LRCX −4.7%, AMD −2.6%."
+    },
+    {
+      "group": "NVDL",
+      "text": "NVDA +0.3%, holding up despite the export-control bill; NVDL volume ~1.4x its 3-month average."
+    },
+    {
+      "group": "UPRO / SPXU / SPXL",
+      "text": "SPY +0.5% at the start of the holiday-shortened week, led by communication services and energy."
+    },
+    {
+      "group": "TNA / TZA",
+      "text": "IWM +0.3% with the 10-year yield back above 5%."
+    },
+    {
+      "group": "LABU",
+      "text": "XBI +0.1%; Viking −27% on AbbVie's obesity licensing deal; Sana and Mineralys up on FDA news."
+    },
+    {
+      "group": "FNGU",
+      "text": "FNGS +1.5% (last trade ~12:34 p.m. CT) on megacap gains, Alphabet's Gemini Helium launch in focus."
+    },
+    {
+      "group": "CONL / MSTX",
+      "text": "Bitcoin −4.3% over 24h to ~$44.8K; COIN +3.9% anyway (no company news checked), MSTR −0.3%."
+    }
+  ],
+  "leveraged_note": "Intraday price, % change and volume (Yahoo, ~12:50 p.m. CT) vs Friday's close. vol_vs_avg = intraday volume ÷ 3-month average daily volume. Underlying % is the intraday move of QQQ, TSLA, SOXX (proxy for the ICE Semi index), NVDA, SPY, IWM, XBI, FNGS, COIN and MSTR.",
+  "unusual": [
+    {
+      "ticker": "CSBR",
+      "relvol": 3066.0,
+      "pct": 132.74,
+      "reason": "26.1M shares vs ~8.5K ADV; subsidiary licensed an ADC to Ipsen (up to $880M plus royalties); ~$0.2B cap"
+    },
+    {
+      "ticker": "DXLG",
+      "relvol": 453.1,
+      "pct": 35.15,
+      "reason": "51.1M shares vs ~113K ADV; lender tender offer at $0.85 tied to FullBeauty merger (under $5)"
+    },
+    {
+      "ticker": "HEPS",
+      "relvol": 45.2,
+      "pct": -30.66,
+      "reason": "7.7M shares vs ~171K ADV; planned Nasdaq delisting of ADSs (under $5)"
+    },
+    {
+      "ticker": "CARS",
+      "relvol": 7.65,
+      "pct": 32.15,
+      "reason": "6.4M shares vs ~832K ADV; Capital One to acquire for $17.00/share cash (~$993M); ~$0.9B cap"
+    },
+    {
+      "ticker": "MLYS",
+      "relvol": 4.23,
+      "pct": 8.65,
+      "reason": "7.0M shares vs ~1.65M ADV; FDA approved Lohypto (lorundrostat) for uncontrolled hypertension; ~$1.2B cap"
+    }
+  ],
+  "unusual_options": "No options-flow source was checked. Among quality stocks (≥$5, ≥$2B), none had reached 3x average volume by midday; ASTS (2.5x) and XE (2.5x) lead. The names listed are below the quality filters.",
+  "earnings": {
+    "before_open": [],
+    "after_close": []
+  },
+  "watchlist": {
+    "criteria": [
+      "Price ≥ $5 and market cap ≥ $2B",
+      "Pre-market gap ≥ +3% (gap up) or ≤ −3% (gap down) vs prior close",
+      "Confirmed news catalyst: earnings/guidance, M&A, analyst action, FDA/trial data, or major contract",
+      "Pre-market volume ≥ 100K shares; relative volume ≥ 3× preferred where available",
+      "Excluded: dilution/offering filings, reverse split in last 90 days, OTC listings, no identifiable news",
+      "Up to 10 names, ranked by absolute gap size"
+    ],
+    "items": [
+      {
+        "ticker": "ASTS",
+        "company": "AST SpaceMobile",
+        "direction": "up",
+        "prior_close": 28.12,
+        "premarket_price": 32.485,
+        "gap_pct": 15.52,
+        "relvol": 2.55,
+        "catalyst": "Selected as first partner in AT&T/Verizon/T-Mobile satellite-mobile JV",
+        "risk": "Up ~13% on Dec 17 and more than quadrupled this year; heavy retail interest"
+      },
+      {
+        "ticker": "XE",
+        "company": "X-Energy",
+        "direction": "up",
+        "prior_close": 9.51,
+        "premarket_price": 10.57,
+        "gap_pct": 11.15,
+        "relvol": 2.49,
+        "catalyst": "Joint development agreement with Vistra for a proposed 12-unit Xe-100 plant; Amazon co-funding feasibility study",
+        "risk": "Faded from the open: trading ~$10.27 vs $10.57 open; agreement is at feasibility stage"
+      },
+      {
+        "ticker": "ONDS",
+        "company": "Ondas Holdings",
+        "direction": "up",
+        "prior_close": 4.68,
+        "premarket_price": 5.17,
+        "gap_pct": 10.47,
+        "relvol": 1.04,
+        "catalyst": "Army counter-drone contract selection (DZYNE); Oppenheimer positive note",
+        "risk": "Prior close was under $5; price only just above the $5 floor"
+      },
+      {
+        "ticker": "KRMN",
+        "company": "Karman Holdings",
+        "direction": "up",
+        "prior_close": 38.44,
+        "premarket_price": 41.25,
+        "gap_pct": 7.31,
+        "relvol": 0.39,
+        "catalyst": "$180M long-term agreement supporting Munitions Acceleration Council program",
+        "risk": "Faded slightly from the open ($40.76 vs $41.25)"
+      },
+      {
+        "ticker": "AGLT",
+        "company": "Agility Robotics",
+        "direction": "up",
+        "prior_close": 13.49,
+        "premarket_price": 14.395,
+        "gap_pct": 6.71,
+        "relvol": 1.7,
+        "catalyst": "Targets 2027 Digit 5 deliveries with $300M in committed orders (weekend report)",
+        "risk": "Recent IPO; volatile"
+      },
+      {
+        "ticker": "HSAI",
+        "company": "Hesai Group",
+        "direction": "up",
+        "prior_close": 15.99,
+        "premarket_price": 17.031,
+        "gap_pct": 6.51,
+        "relvol": 1.37,
+        "catalyst": "Expanded lidar supply agreement with AI robotics firm Sharpa",
+        "risk": "Deal value not disclosed; China ADRs broadly higher"
+      },
+      {
+        "ticker": "PS",
+        "company": "Pershing Square",
+        "direction": "up",
+        "prior_close": 34.72,
+        "premarket_price": 36.86,
+        "gap_pct": 6.16,
+        "relvol": 0.77,
+        "catalyst": "Citi upgraded to Buy from Sell, PT $45",
+        "risk": ""
+      },
+      {
+        "ticker": "VST",
+        "company": "Vistra",
+        "direction": "up",
+        "prior_close": 139.86,
+        "premarket_price": 146.485,
+        "gap_pct": 4.74,
+        "relvol": 0.83,
+        "catalyst": "Amazon signed a 20-year PPA for Beaver Valley's ~1,900 MW of existing nuclear capacity",
+        "risk": ""
+      }
+    ],
+    "excluded": "Peer read-through, no company-specific catalyst: VKTX (gap −16.2%, AbbVie–Raynovent obesity deal). Product launch, not a listed catalyst type: GOOGL (+4.2%, Gemini Helium). No identifiable news: U (+3.1%). Below $2B market cap: CSBR (+82.7%), KNOP (+17.1%), MLYS (+13.5%), CARS (+32.4%, Capital One deal), UUUU (+5.3%). Gap under 3% despite a catalyst: ANT (−2.9%), HAWK (+2.7%), RBLX (+1.5%, Oppenheimer PT raise), NBIS (+0.05% open, −5.3% now after Cantor downgrade), PRAX (+0.6%). Offering/dilution: RZLV (expanded ATM; also under $5 and $2B).",
+    "empty_reason": "",
+    "price_label": "Open",
+    "move_label": "Gap",
+    "subtitle": "REGULAR SESSION screen at ~12:50 p.m. CT: gap = today's open vs Friday's close (Yahoo); rel vol = intraday volume ÷ 3-month ADV; catalysts checked against Yahoo Finance, StockTitan, Motley Fool and Benzinga headlines."
+  }
+}
