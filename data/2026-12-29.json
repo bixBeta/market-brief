@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "weekday": "Tuesday",
   "session": "REGULAR SESSION",
-  "generated_at": "2026-12-29T17:25:00-06:00",
-  "data_as_of": "Tue Dec 29 regular-session closes (Yahoo Finance v7 quote API and v1 screener, read ~5:05–5:20 p.m. CT). Futures are Mar contracts at the 4:00 p.m. CT settle; DXY and Bitcoin live at ~5:05 p.m. CT.",
+  "generated_at": "2026-12-29T17:07:00-06:00",
+  "data_as_of": "Tue Dec 29 regular-session closes (Yahoo Finance v7 quote API and v1 screener, read ~5:04–5:07 p.m. CT). Futures are Mar contracts at the 4:00 p.m. CT settle; DXY and Bitcoin live at ~5:05 p.m. CT.",
   "headline": "Stocks fell for a second day as chipmakers slid and the 10-year yield rose to 5.06%; IonQ jumped 8% on its S&P MidCap 400 addition, and the Fed minutes come Wednesday.",
   "snapshot": [
     {
@@ -143,7 +143,7 @@
     "No options-flow source was checked. The website was checked after publishing; see the delivery message for whether it updated."
   ],
   "sources": [
-    "Yahoo Finance v7 quote API and v1 screener via the built-in browser (Dec 29 close; read ~5:05–5:20 p.m. CT)",
+    "Yahoo Finance v7 quote API and v1 screener via the built-in browser (Dec 29 close; read ~5:04–5:07 p.m. CT)",
     "Yahoo Finance headline search per ticker (Dec 28–29)",
     "MT Newswires via Yahoo, 'Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack' (Dec 29, headline only)",
     "MT Newswires via Yahoo, 'Update: IonQ to Join S&P MidCap 400; Shares Rise' (Dec 29)",
