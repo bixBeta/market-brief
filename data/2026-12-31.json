@@ -1,0 +1,855 @@
+{
+  "date": "2026-12-31",
+  "weekday": "Thursday",
+  "session": "PRE-MARKET",
+  "generated_at": "2026-12-31T08:12:00-06:00",
+  "data_as_of": "Thu Dec 31 pre-market: stock and ETF quotes ~7:50–8:04 a.m. CT (StockAnalysis quote API; Yahoo v1 screener ~7:52 a.m. CT) via the built-in browser. Futures, WTI and gold are Yahoo quotes stamped ~7:05 a.m. CT (delayed); VIX, 10Y and DXY ~7:37–7:42 a.m. CT; Bitcoin ~7:52 a.m. CT.",
+  "headline": "Futures fall on the last trading day of 2026 as oil jumps 5.7% on reports Trump is weighing new Iran strikes, while a new refined-copper tariff sends copper and copper miners sharply higher.",
+  "snapshot": [
+    {
+      "name": "S&P 500 futures (Mar)",
+      "level": "7,349.25",
+      "change": "−42.25",
+      "pct": -0.57
+    },
+    {
+      "name": "Nasdaq-100 futures (Mar)",
+      "level": "27,601.50",
+      "change": "−217.75",
+      "pct": -0.78
+    },
+    {
+      "name": "Dow futures (Mar)",
+      "level": "50,039",
+      "change": "−276",
+      "pct": -0.55
+    },
+    {
+      "name": "Russell 2000 futures (Mar)",
+      "level": "2,648.90",
+      "change": "−14.60",
+      "pct": -0.55
+    },
+    {
+      "name": "VIX",
+      "level": "17.83",
+      "change": "+1.01",
+      "pct": 6.0
+    },
+    {
+      "name": "10Y yield",
+      "level": "5.150%",
+      "change": "+0.094 pt",
+      "pct": 1.86
+    },
+    {
+      "name": "DXY",
+      "level": "107.18",
+      "change": "+0.18",
+      "pct": 0.17
+    },
+    {
+      "name": "WTI crude (Feb)",
+      "level": "80.71",
+      "change": "+4.35",
+      "pct": 5.7
+    },
+    {
+      "name": "Gold (Feb)",
+      "level": "3,564.00",
+      "change": "+30.40",
+      "pct": 0.86
+    },
+    {
+      "name": "Bitcoin",
+      "level": "50,869",
+      "change": "+2,113 (24h)",
+      "pct": 4.33
+    }
+  ],
+  "cash_close": [
+    {
+      "name": "S&P 500 (Wed Dec 30 close)",
+      "level": "7,331.44",
+      "pct": -0.84
+    },
+    {
+      "name": "Nasdaq-100 (Wed Dec 30 close)",
+      "level": "27,555.18",
+      "pct": -0.72
+    },
+    {
+      "name": "Dow (Wed Dec 30 close)",
+      "level": "49,962.51",
+      "pct": -0.98
+    },
+    {
+      "name": "Russell 2000 (Wed Dec 30 close)",
+      "level": "2,645.17",
+      "pct": -1.53
+    }
+  ],
+  "drivers": "US futures are lower for a fourth day on the last session of 2026: S&P 500 futures −0.6%, Nasdaq-100 −0.8%. The New York Times reported that Trump is seriously weighing a return to major strikes on Iran (no decision made), and Iran's army claims tankers were hit by mines near the Strait of Hormuz (unverified by Reuters). WTI is up 5.7% to ~$80.7, reversing Wednesday's drop, and airlines and cruise lines are lower. Trump signed a proclamation imposing a 15% tariff on imported refined copper from Jan 1, rising to 30% in 2028 (ore, concentrate and scrap exempt). Comex copper is up ~8% after jumping as much as 16–18%, lifting FCX, HBM, SCCO, TECK and ERO 5–18%. Bitcoin is back above $50K (+4%), lifting MSTR and other crypto names. The 10-year yield is up to 5.15%, on track for its first year-end above 5% since 2001, with two more quarter-point Fed hikes priced by April. The S&P 500 has formed a 'death cross' but is still up ~7% for the year. Stocks trade a full session; bonds close early at 1:00 p.m. CT, and markets are closed Friday.",
+  "calendar": [
+    {
+      "time": "7:30 a.m.",
+      "event": "Initial jobless claims (wk)",
+      "detail": "Est. 190K; continuing claims est. 1,655K. Released before this brief; result not captured"
+    },
+    {
+      "time": "9:00 a.m.",
+      "event": "4- and 8-week T-bill auctions",
+      "detail": "$90B / $95B"
+    },
+    {
+      "time": "1:00 p.m.",
+      "event": "Bond market early close (SIFMA)",
+      "detail": "Stocks trade a full session to 3:00 p.m."
+    },
+    {
+      "time": "All day",
+      "event": "No scheduled Fed speakers",
+      "detail": ""
+    },
+    {
+      "time": "Fri",
+      "event": "Markets closed for New Year's Day",
+      "detail": ""
+    },
+    {
+      "time": "Earnings",
+      "event": "None of note",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "Run fired on schedule at 7:51 a.m. CT; session PRE-MARKET. Data was read live in the built-in browser on the Mac, and page and API dates were confirmed as Dec 31.",
+    "Quality universe: the Yahoo v1 screener returned 4,583 US equities with price ≥ $5 and market cap ≥ $2B. Yahoo had a pre-market quote for 862 of them. Pre-market price, % and volume came from the StockAnalysis quote API (ep/ecp/epv) for 500 names: the ~330 most liquid plus every Yahoo mover beyond ±1%. Movers lists require ≥ 10K pre-market shares. Gaps ≥ 3% dropped for thin volume: EOG +4.5% (2.5K sh), CAI +4.4% (6.9K), MNSO +3.6% (3K), CVLT +3.5% (9.4K), LBRT/SM +3.3% (<7K), IMO +3.2% (1K), HSAI +3.1% (3K), ECO +3.1% (7K), ARE −3.3% (325), RNW −3.0% (450). FCPT −5.2% and MAAS −4.0% on Yahoo had no StockAnalysis pre-market print.",
+    "Gap watchlist is empty under a strict reading of the rules, as in the Dec 30 run. The copper tariff is a trade-policy catalyst, not one of the listed company-specific types (earnings/guidance, M&A, analyst action, FDA/trial, major contract); crypto names are moving on Bitcoin. All are listed under 'excluded'. If you want policy catalysts like tariffs to count, the screen rule needs changing.",
+    "Relative volume is null for the pre-market lists: there is no pre-market average to compare against. Leveraged-ETF vol_vs_avg is 'n/a' this run: Yahoo stopped responding (navigation denied) before the 3-month averages were pulled, and StockAnalysis rate-limited (HTTP 429) for several minutes.",
+    "CNBC's 'stocks making the biggest moves' page returned 403 in the browser and to WebFetch; catalysts came from TradingKey, ZeroHedge (mirror), ChartMill and GuruFocus/Invezz headlines instead. Rubrik's +4.4% is attributed to cybersecurity demand by ZeroHedge; no company-specific news was found.",
+    "Under-$5 lists come from the StockAnalysis pre-market gainers/losers top 10, filtered to ≥ 100K pre-market shares (UZX, ABTS, HCAT dropped; JLHL dropped as it trades above $5). News was not checked for most of these names given time limits, so they are flagged as unverified. Float wasn't available.",
+    "No options-flow source was checked."
+  ],
+  "sources": [
+    "Yahoo Finance v1 screener and v7 quote API via the built-in browser (~7:52 a.m. CT Dec 31)",
+    "StockAnalysis.com quote API and pre-market gainers/losers page (Updated Dec 31, ~7:50–8:04 a.m. CT)",
+    "TradingKey, 'US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks' (Dec 31, 5:51 a.m. ET)",
+    "ZeroHedge via mirror, 'Futures Slide, Oil And Copper Soar As Trump Rings Out 2026 With Iran Strike Threat, Metal Tariffs' (Dec 31, 8:23 a.m. ET)",
+    "ChartMill, 'S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline' (Dec 31)",
+    "GuruFocus / Invezz / Unusual Whales headlines on Freeport-McMoRan and the copper tariff (Dec 30–31)"
+  ],
+  "gainers": [
+    {
+      "ticker": "TGB",
+      "company": "Trekor Metals",
+      "price": 6.84,
+      "pct": 18.13,
+      "volume": "525.6K",
+      "relvol": null,
+      "catalyst": "Copper tariff; US copper output (Florence Copper, Arizona)"
+    },
+    {
+      "ticker": "FCX",
+      "company": "Freeport-McMoRan",
+      "price": 55.23,
+      "pct": 10.39,
+      "volume": "1.29M",
+      "relvol": null,
+      "catalyst": "Trump's 15% tariff on imported refined copper (effective Jan 1; 30% from 2028); Comex copper +8%; largest US copper producer"
+    },
+    {
+      "ticker": "HBM",
+      "company": "Hudbay Minerals",
+      "price": 19.8,
+      "pct": 9.51,
+      "volume": "243.7K",
+      "relvol": null,
+      "catalyst": "Trump's 15% tariff on imported refined copper (effective Jan 1; 30% from 2028); Comex copper +8%"
+    },
+    {
+      "ticker": "PURR",
+      "company": "Hyperliquid Strategies",
+      "price": 8.19,
+      "pct": 7.06,
+      "volume": "364.2K",
+      "relvol": null,
+      "catalyst": "Crypto rally; Bitcoin +4% to ~$51K"
+    },
+    {
+      "ticker": "SCCO",
+      "company": "Southern Copper",
+      "price": 149.0,
+      "pct": 6.73,
+      "volume": "145.5K",
+      "relvol": null,
+      "catalyst": "Trump's 15% tariff on imported refined copper (effective Jan 1; 30% from 2028); Comex copper +8%"
+    },
+    {
+      "ticker": "MSTR",
+      "company": "Strategy",
+      "price": 66.35,
+      "pct": 6.3,
+      "volume": "898.0K",
+      "relvol": null,
+      "catalyst": "Bitcoin back above $50K"
+    },
+    {
+      "ticker": "BMNR",
+      "company": "BitMine Immersion",
+      "price": 13.26,
+      "pct": 5.66,
+      "volume": "773.8K",
+      "relvol": null,
+      "catalyst": "Crypto rally (Bitcoin +4%)"
+    },
+    {
+      "ticker": "TECK",
+      "company": "Teck Resources",
+      "price": 50.92,
+      "pct": 5.36,
+      "volume": "39.6K",
+      "relvol": null,
+      "catalyst": "Trump's 15% tariff on imported refined copper (effective Jan 1; 30% from 2028); Comex copper +8%"
+    },
+    {
+      "ticker": "ERO",
+      "company": "Ero Copper",
+      "price": 20.25,
+      "pct": 5.3,
+      "volume": "74.0K",
+      "relvol": null,
+      "catalyst": "Trump's 15% tariff on imported refined copper (effective Jan 1; 30% from 2028); Comex copper +8%"
+    },
+    {
+      "ticker": "CRCL",
+      "company": "Circle Internet",
+      "price": 45.33,
+      "pct": 4.5,
+      "volume": "235.3K",
+      "relvol": null,
+      "catalyst": "Crypto rally; no company news found"
+    }
+  ],
+  "losers": [
+    {
+      "ticker": "TSEM",
+      "company": "Tower Semiconductor",
+      "price": 123.4,
+      "pct": -3.47,
+      "volume": "36.8K",
+      "relvol": null,
+      "catalyst": "Chip stocks weaker; no company news found"
+    },
+    {
+      "ticker": "ALK",
+      "company": "Alaska Air",
+      "price": 35.5,
+      "pct": -3.24,
+      "volume": "19.8K",
+      "relvol": null,
+      "catalyst": "Airlines lower as WTI jumps 5.7%"
+    },
+    {
+      "ticker": "AXTI",
+      "company": "AXT Inc",
+      "price": 31.43,
+      "pct": -2.72,
+      "volume": "188.3K",
+      "relvol": null,
+      "catalyst": "Chip/optical names weaker; no company news found"
+    },
+    {
+      "ticker": "UAL",
+      "company": "United Airlines",
+      "price": 106.99,
+      "pct": -2.68,
+      "volume": "40.8K",
+      "relvol": null,
+      "catalyst": "Oil spike on Iran strike reports"
+    },
+    {
+      "ticker": "AAL",
+      "company": "American Airlines",
+      "price": 12.08,
+      "pct": -2.34,
+      "volume": "455.6K",
+      "relvol": null,
+      "catalyst": "Oil spike on Iran strike reports"
+    },
+    {
+      "ticker": "NCLH",
+      "company": "Norwegian Cruise Line",
+      "price": 17.57,
+      "pct": -2.23,
+      "volume": "38.0K",
+      "relvol": null,
+      "catalyst": "Fuel costs: oil +5.7%"
+    },
+    {
+      "ticker": "DAL",
+      "company": "Delta Air Lines",
+      "price": 82.62,
+      "pct": -2.19,
+      "volume": "20.4K",
+      "relvol": null,
+      "catalyst": "Oil spike on Iran strike reports"
+    },
+    {
+      "ticker": "CAMT",
+      "company": "Camtek",
+      "price": 76.2,
+      "pct": -2.11,
+      "volume": "13.2K",
+      "relvol": null,
+      "catalyst": "Semicap weaker; no company news found"
+    },
+    {
+      "ticker": "CCL",
+      "company": "Carnival",
+      "price": 29.6,
+      "pct": -2.08,
+      "volume": "72.1K",
+      "relvol": null,
+      "catalyst": "Fuel costs: oil +5.7%"
+    },
+    {
+      "ticker": "AAOI",
+      "company": "Applied Optoelectronics",
+      "price": 29.5,
+      "pct": -1.99,
+      "volume": "130.5K",
+      "relvol": null,
+      "catalyst": "Optical names weaker; no company news found"
+    }
+  ],
+  "active_shares": [
+    {
+      "ticker": "NVDA",
+      "price": 135.19,
+      "pct": -1.08,
+      "volume": "2.50M",
+      "relvol": null
+    },
+    {
+      "ticker": "USAR",
+      "price": 6.75,
+      "pct": 1.81,
+      "volume": "1.82M",
+      "relvol": null
+    },
+    {
+      "ticker": "FCX",
+      "price": 55.23,
+      "pct": 10.39,
+      "volume": "1.29M",
+      "relvol": null
+    },
+    {
+      "ticker": "MSTR",
+      "price": 66.35,
+      "pct": 6.3,
+      "volume": "898.0K",
+      "relvol": null
+    },
+    {
+      "ticker": "BMNR",
+      "price": 13.26,
+      "pct": 5.66,
+      "volume": "773.8K",
+      "relvol": null
+    },
+    {
+      "ticker": "CRWV",
+      "price": 53.05,
+      "pct": -1.43,
+      "volume": "767.9K",
+      "relvol": null
+    },
+    {
+      "ticker": "RIO",
+      "price": 77.98,
+      "pct": 2.13,
+      "volume": "673.0K",
+      "relvol": null
+    },
+    {
+      "ticker": "MU",
+      "price": 685.45,
+      "pct": -1.83,
+      "volume": "576.4K",
+      "relvol": null
+    },
+    {
+      "ticker": "TGB",
+      "price": 6.84,
+      "pct": 18.13,
+      "volume": "525.6K",
+      "relvol": null
+    },
+    {
+      "ticker": "AAL",
+      "price": 12.08,
+      "pct": -2.34,
+      "volume": "455.6K",
+      "relvol": null
+    }
+  ],
+  "active_dollars": [
+    {
+      "ticker": "MU",
+      "dollar_volume": "$395M"
+    },
+    {
+      "ticker": "NVDA",
+      "dollar_volume": "$338M"
+    },
+    {
+      "ticker": "FCX",
+      "dollar_volume": "$71M"
+    },
+    {
+      "ticker": "RBRK",
+      "dollar_volume": "$65M"
+    },
+    {
+      "ticker": "MSTR",
+      "dollar_volume": "$60M"
+    }
+  ],
+  "active_dollars_note": "Pre-market price × pre-market volume (StockAnalysis, ~7:50–8:04 a.m. CT), computed over the 500 quality names checked this run. ETFs excluded.",
+  "penny_gainers": [
+    {
+      "ticker": "VIVK",
+      "company": "Vivakor",
+      "price": 0.99,
+      "pct": 77.64,
+      "volume": "38.52M",
+      "mcap": "$0.4M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified; 38.5M shares on a sub-$1M cap — pump-and-dump pattern"
+    },
+    {
+      "ticker": "NAMI",
+      "company": "Jinxin Technology",
+      "price": 0.79,
+      "pct": 71.28,
+      "volume": "39.36M",
+      "mcap": "$1.5M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified; 39M shares on a ~$1.5M cap — pump-and-dump pattern"
+    },
+    {
+      "ticker": "JEM",
+      "company": "707 Cayman Holdings",
+      "price": 4.84,
+      "pct": 44.05,
+      "volume": "5.13M",
+      "mcap": "$0.1M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified; ~$0.1M listed cap"
+    },
+    {
+      "ticker": "POAS",
+      "company": "Phaos Technology",
+      "price": 1.37,
+      "pct": 33.01,
+      "volume": "4.58M",
+      "mcap": "$2.2M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified"
+    },
+    {
+      "ticker": "TONX",
+      "company": "TON Strategy",
+      "price": 1.79,
+      "pct": 31.25,
+      "volume": "1.81M",
+      "mcap": "$75.6M",
+      "float": "n/a",
+      "flag": false,
+      "note": "Crypto-treasury name; crypto up overnight (Bitcoin +4%)"
+    },
+    {
+      "ticker": "VEEA",
+      "company": "Veea",
+      "price": 2.89,
+      "pct": 27.31,
+      "volume": "7.57M",
+      "mcap": "$9.2M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified"
+    },
+    {
+      "ticker": "SLXN",
+      "company": "Silexion Therapeutics",
+      "price": 1.53,
+      "pct": 23.39,
+      "volume": "18.74M",
+      "mcap": "$0.7M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified; 18.7M shares on a <$1M cap"
+    },
+    {
+      "ticker": "COPR",
+      "company": "Idaho Copper",
+      "price": 0.73,
+      "pct": 18.79,
+      "volume": "13.48M",
+      "mcap": "$11.5M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Likely copper-tariff sympathy; no company news checked"
+    },
+    {
+      "ticker": "DFLI",
+      "company": "Dragonfly Energy",
+      "price": 4.74,
+      "pct": 18.38,
+      "volume": "4.29M",
+      "mcap": "$7.8M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Second big move in two days (was $1.71 yesterday pre-market in our data; verify for a reverse split)"
+    }
+  ],
+  "penny_losers": [
+    {
+      "ticker": "WXM",
+      "company": "WF International",
+      "price": 0.22,
+      "pct": -42.26,
+      "volume": "1.06M",
+      "mcap": "$3.1M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Second straight ~−42% pre-market drop; no news checked"
+    },
+    {
+      "ticker": "MNTK",
+      "company": "Montauk Renewables",
+      "price": 0.43,
+      "pct": -35.6,
+      "volume": "185.6K",
+      "mcap": "$96.2M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified; price looks inconsistent with this name's history — verify quote"
+    },
+    {
+      "ticker": "WNW",
+      "company": "Meiwu Technology",
+      "price": 0.44,
+      "pct": -26.9,
+      "volume": "1.10M",
+      "mcap": "$16.0M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified"
+    },
+    {
+      "ticker": "SNSC",
+      "company": "SunScout Holding",
+      "price": 0.18,
+      "pct": -19.99,
+      "volume": "602.0K",
+      "mcap": "$8.4M",
+      "float": "n/a",
+      "flag": true,
+      "note": "Reversing Wednesday's +24% spike; no news checked"
+    },
+    {
+      "ticker": "CDT",
+      "company": "CDT Equity",
+      "price": 0.3,
+      "pct": -19.27,
+      "volume": "661.5K",
+      "mcap": "<$0.1M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified"
+    },
+    {
+      "ticker": "AGRZ",
+      "company": "Agroz",
+      "price": 0.48,
+      "pct": -19.26,
+      "volume": "362.9K",
+      "mcap": "$1.7M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified"
+    },
+    {
+      "ticker": "AXG",
+      "company": "Solowin Holdings",
+      "price": 0.07,
+      "pct": -18.07,
+      "volume": "2.46M",
+      "mcap": "$0.1M",
+      "float": "n/a",
+      "flag": true,
+      "note": "No news checked this run; treat as unverified; sub-$0.10 price"
+    }
+  ],
+  "leveraged": [
+    {
+      "ticker": "TQQQ",
+      "underlying": "Nasdaq-100",
+      "leverage": "3x bull",
+      "price": 51.22,
+      "pct": -1.16,
+      "volume": "2.53M",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.29
+    },
+    {
+      "ticker": "SQQQ",
+      "underlying": "Nasdaq-100",
+      "leverage": "3x bear",
+      "price": 40.5,
+      "pct": 1.12,
+      "volume": "1.53M",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.29
+    },
+    {
+      "ticker": "TSLL",
+      "underlying": "Tesla",
+      "leverage": "2x bull",
+      "price": 9.49,
+      "pct": -0.42,
+      "volume": "364.5K",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.27
+    },
+    {
+      "ticker": "TSLQ",
+      "underlying": "Tesla",
+      "leverage": "2x bear",
+      "price": 11.42,
+      "pct": 0.62,
+      "volume": "78.5K",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.27
+    },
+    {
+      "ticker": "SOXL",
+      "underlying": "ICE Semiconductor",
+      "leverage": "3x bull",
+      "price": 34.64,
+      "pct": -2.2,
+      "volume": "11.55M",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.79
+    },
+    {
+      "ticker": "SOXS",
+      "underlying": "ICE Semiconductor",
+      "leverage": "3x bear",
+      "price": 40.75,
+      "pct": 2.26,
+      "volume": "7.12M",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.79
+    },
+    {
+      "ticker": "NVDL",
+      "underlying": "Nvidia",
+      "leverage": "2x bull",
+      "price": 10.29,
+      "pct": -2.09,
+      "volume": "2.59M",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -1.08
+    },
+    {
+      "ticker": "UPRO",
+      "underlying": "S&P 500",
+      "leverage": "3x bull",
+      "price": 120.43,
+      "pct": -0.78,
+      "volume": "74.8K",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.22
+    },
+    {
+      "ticker": "SPXU",
+      "underlying": "S&P 500",
+      "leverage": "3x bear",
+      "price": 37.83,
+      "pct": 1.1,
+      "volume": "108.6K",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.22
+    },
+    {
+      "ticker": "SPXL",
+      "underlying": "S&P 500",
+      "leverage": "3x bull",
+      "price": 219.83,
+      "pct": -0.88,
+      "volume": "48.3K",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.22
+    },
+    {
+      "ticker": "TNA",
+      "underlying": "Russell 2000",
+      "leverage": "3x bull",
+      "price": 45.53,
+      "pct": -1.22,
+      "volume": "68.8K",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.34
+    },
+    {
+      "ticker": "TZA",
+      "underlying": "Russell 2000",
+      "leverage": "3x bear",
+      "price": 54.56,
+      "pct": 1.13,
+      "volume": "54.5K",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.34
+    },
+    {
+      "ticker": "LABU",
+      "underlying": "S&P Biotech (XBI)",
+      "leverage": "3x bull",
+      "price": 211.0,
+      "pct": -1.31,
+      "volume": "1.3K",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": -0.27
+    },
+    {
+      "ticker": "FNGU",
+      "underlying": "NYSE FANG+",
+      "leverage": "3x bull",
+      "price": 22.63,
+      "pct": -1.35,
+      "volume": "51.1K",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": null
+    },
+    {
+      "ticker": "CONL",
+      "underlying": "Coinbase",
+      "leverage": "2x bull",
+      "price": 1.29,
+      "pct": 7.5,
+      "volume": "740.4K",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": 3.65
+    },
+    {
+      "ticker": "MSTX",
+      "underlying": "Strategy (MSTR)",
+      "leverage": "2x bull",
+      "price": 2.56,
+      "pct": 12.28,
+      "volume": "2.16M",
+      "vol_vs_avg": "n/a",
+      "underlying_pct": 6.3
+    }
+  ],
+  "leveraged_drivers": [
+    {
+      "group": "TQQQ / SQQQ",
+      "text": "QQQ −0.3% pre-market (futures −0.8%); megacaps broadly lower, Alphabet and Meta down ~1%."
+    },
+    {
+      "group": "TSLL / TSLQ",
+      "text": "TSLA −0.3% on light volume ahead of Q4 delivery data due early January."
+    },
+    {
+      "group": "SOXL / SOXS",
+      "text": "SOXX −0.8%: MU −1.8% (on track for a ninth straight loss), TSEM −3.5%; the chip-export law takes effect Jan 1."
+    },
+    {
+      "group": "NVDL",
+      "text": "NVDA −1.1% on 2.5M pre-market shares, the most active quality name."
+    },
+    {
+      "group": "UPRO / SPXU / SPXL",
+      "text": "SPY −0.2%: oil spike and rate-hike fears weigh; energy and materials are the only strong groups."
+    },
+    {
+      "group": "TNA / TZA",
+      "text": "IWM −0.3% after Wednesday's −1.5%, with the 10Y yield at 5.15%."
+    },
+    {
+      "group": "LABU",
+      "text": "XBI −0.3% on thin trade; no major biotech catalyst."
+    },
+    {
+      "group": "FNGU",
+      "text": "FANG+ lower pre-market (NVDA, META, GOOGL down). FNGS traded only 1.3K shares, so underlying_pct is null."
+    },
+    {
+      "group": "CONL / MSTX",
+      "text": "Bitcoin +4.3% to ~$50.9K; COIN +3.7%, MSTR +6.3%."
+    }
+  ],
+  "leveraged_note": "Pre-market price, % change and volume (StockAnalysis ~8:00–8:04 a.m. CT). vol_vs_avg not available this run (see notes). Underlying % is the pre-market move in QQQ, TSLA, SOXX, NVDA, SPY, IWM, XBI, COIN and MSTR.",
+  "unusual": [
+    {
+      "ticker": "FCX",
+      "relvol": null,
+      "pct": 10.39,
+      "reason": "1.29M pre-market shares, third most active quality name, on the refined-copper tariff"
+    },
+    {
+      "ticker": "TGB",
+      "relvol": null,
+      "pct": 18.13,
+      "reason": "526K pre-market shares on an 18% gap; biggest quality gainer"
+    },
+    {
+      "ticker": "MSTX",
+      "relvol": null,
+      "pct": 12.28,
+      "reason": "2.16M pre-market shares as Bitcoin reclaims $50K"
+    },
+    {
+      "ticker": "MSTR",
+      "relvol": null,
+      "pct": 6.3,
+      "reason": "898K pre-market shares tracking Bitcoin +4%"
+    },
+    {
+      "ticker": "SOXL",
+      "relvol": null,
+      "pct": -2.2,
+      "reason": "11.5M pre-market shares, the heaviest ETF print in the leveraged list, as chips slide"
+    }
+  ],
+  "unusual_options": "No options-flow source was checked. Pre-market relative volume isn't available, so these are flagged on raw pre-market volume.",
+  "earnings": {
+    "before_open": [],
+    "after_close": []
+  },
+  "watchlist": {
+    "criteria": [
+      "Price ≥ $5 and market cap ≥ $2B",
+      "Pre-market gap ≥ +3% (gap up) or ≤ −3% (gap down) vs prior close",
+      "Confirmed news catalyst: earnings/guidance, M&A, analyst action, FDA/trial data, or major contract",
+      "Pre-market volume ≥ 100K shares; relative volume ≥ 3× preferred where available",
+      "Excluded: dilution/offering filings, reverse split in last 90 days, OTC listings, no identifiable news",
+      "Up to 10 names, ranked by absolute gap size"
+    ],
+    "items": [],
+    "excluded": "Copper-tariff policy move, not a listed company catalyst: TGB +18.1% (526K sh), FCX +10.4% (1.29M), HBM +9.5% (244K), SCCO +6.7% (145K), HL +3.2% (372K, silver/metals). Crypto move, no company news: PURR +7.1% (364K), MSTR +6.3% (898K), BMNR +5.7% (774K), CRCL +4.5% (235K), COIN +3.7% (141K). Sector move: RBRK +4.4% (380K, cybersecurity demand). Gaps ≥ 3% on < 100K shares: TECK, ERO, BHP, SBSW, TSEM, ALK, EOG, CAI, MNSO, CVLT, LBRT, SM, IMO, HSAI, ECO, ARE, RNW.",
+    "empty_reason": "No quality name gapped ≥ 3% on ≥ 100K pre-market shares with a company-specific catalyst of the listed types. Today's large gaps come from the refined-copper tariff (a trade-policy move) and the Bitcoin rally.",
+    "price_label": "Pre-mkt",
+    "move_label": "Gap",
+    "subtitle": "Pre-market screen as of ~8:00 a.m. CT Dec 31 (StockAnalysis + Yahoo)."
+  }
+}
